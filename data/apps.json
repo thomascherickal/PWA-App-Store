@@ -37,7 +37,7 @@
       "description": "A secure, local-first monthly budget tracker with a rich professional layout, visual analytics and local file storage.",
       "repo": "Budget-Tracker",
       "url": "https://thomascherickal.github.io/Budget-Tracker/",
-      "icon": "https://thomascherickal.github.io/Budget-Tracker/favicon.jpg",
+      "icon": "https://thomascherickal.github.io/Budget-Tracker/icons/icon-192.png",
       "category": "Finance",
       "tags": ["budget", "finance", "analytics", "offline"],
       "pwa": true,
