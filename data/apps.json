@@ -30,7 +30,7 @@
       "pwa": true,
       "updated": "2026-12-22",
       "added": "2026-12-23",
-      "summary": "Build a newsletter on any topic in six stages: choose topics and a theme, edit sections, set the layout and reader list, add a sponsor, check a live preview, then ship to Kit or your chosen tool. Six app themes, a 100-point issue score, and work encrypted on your device."
+      "summary": "Build a newsletter on any topic in six stages: choose topics and a theme, edit sections, set the layout and reader list, add a sponsor, check a live preview, then ship to Kit or your chosen tool. A 100-point issue score, six themes, encrypted local work. Free, MIT."
     },
     {
       "slug": "budget-tracker",
@@ -45,7 +45,7 @@
       "pwa": true,
       "updated": "2026-11-20",
       "added": "2026-12-23",
-      "summary": "Sovereign Budget is a secure monthly budget tracker with a dark glassmorphic design. Log income, recurring costs, one-time expenses and savings targets, then explore weekly, monthly and annual reports with charts and insights. Data stays in your browser, backs up to a JSON file, and works offline once installed."
+      "summary": "Sovereign Budget is a secure monthly budget tracker with a dark glassmorphic design. Log income, recurring costs, one-time expenses and savings targets, then explore weekly, monthly and annual reports with charts and insights. Data stays in your browser, backs up to a JSON file, works offline once installed, and is free (MIT)."
     },
     {
       "slug": "ats-resume-builder-pro",

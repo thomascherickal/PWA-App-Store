@@ -30,3 +30,7 @@ Sign-in uses an email and an 8-digit PIN that stay on your device. API keys stay
 ## Install it
 
 Open the app in Chrome or Edge and use the **Install app** button. On iPhone, choose **Share**, then **Add to Home Screen**. Source and docs: [GitHub](https://github.com/thomascherickal/custom-newsletter-creator).
+
+## License
+
+Free and open source under the [MIT License](https://github.com/thomascherickal/custom-newsletter-creator/blob/HEAD/LICENSE).
