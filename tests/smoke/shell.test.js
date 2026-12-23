@@ -9,8 +9,7 @@ const read = (f) => readFileSync(join(root, f), 'utf8');
 describe('smoke: the store shell', () => {
   it('has every slot the app mounts into', () => {
     const html = read('index.html');
-    for (const id of ['toolbar', 'chips', 'recent', 'count', 'grid', 'detail', 'theme-slot', 'install-store', 'app-total'])
-      expect(html).toContain(`id="${id}"`);
+    for (const id of ['toolbar', 'chips', 'recent', 'count', 'grid', 'detail', 'theme-slot', 'install-store']) expect(html).toContain(`id="${id}"`);
     expect(html).toContain('<script type="module" src="src/boot.js"></script>');
   });
   it('precaches only files that exist', () => {

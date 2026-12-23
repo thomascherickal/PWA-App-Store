@@ -6,7 +6,7 @@ export const TIMING = Object.freeze({ step: 380, hold: 320, fade: 420 });
 const REDUCED_MOTION = '(prefers-reduced-motion: reduce)';
 
 /** What a splash that never shows hands back. */
-const idle = () => ({ done: Promise.resolve(), skip: () => {}, reapply: () => {}, setTagline: () => {} });
+const idle = () => ({ done: Promise.resolve(), skip: () => {}, reapply: () => {} });
 
 /**
  * Shows the launch splash: every look in picker order, then the visitor's own look (`settle()`,
@@ -61,5 +61,5 @@ export function showSplash(win, settle, timing = TIMING) {
   view.node.addEventListener('click', skip);
   doc.addEventListener('keydown', skip);
   step();
-  return { done, skip, reapply: () => applyTheme(current, doc), setTagline: view.setTagline };
+  return { done, skip, reapply: () => applyTheme(current, doc) };
 }

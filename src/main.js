@@ -30,7 +30,6 @@ export async function start(win = globalThis.window, fetcher = globalThis.fetch)
     health,
     state,
     win,
-    owner: 'thomascherickal',
     today: new Date(),
     fetcher,
     nav: win.navigator,
@@ -38,11 +37,9 @@ export async function start(win = globalThis.window, fetcher = globalThis.fetch)
     theme: initialTheme(state.theme()),
   });
   splash.reapply();
-  splash.setTagline(`${apps.length} apps by Thomas Cherickal`);
   watchRoute(app.showRoute, win);
   bindShortcuts(app.actions, doc);
   wireInstallButton(slot('install-store'), win);
-  slot('app-total').textContent = String(apps.length);
   if (new URLSearchParams(win.location.search).has('favorites')) app.actions.favorites();
   registerWorker(win.navigator);
   return app;

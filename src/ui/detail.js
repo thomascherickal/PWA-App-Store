@@ -7,8 +7,6 @@ import { renderMarkdown } from '../markdown.js';
 import { loadDetail } from '../data/details.js';
 import { installSteps, installUrl, PLATFORM_LABELS } from '../install-steps.js';
 
-const repoUrl = (owner, app) => `https://github.com/${owner}/${app.repo}`;
-
 async function share(app, nav, button) {
   const data = { title: app.name, text: app.tagline, url: app.url };
   try {
@@ -66,7 +64,6 @@ export function appDetail(app, ctx) {
       external(installUrl(app), app.pwa ? 'Open to install' : 'Open app', { class: 'btn btn--primary', onclick: open }),
       favoriteButton(app, ctx.state.isFavorite(app.slug), ctx.state.toggleFavorite),
       shareButton,
-      external(repoUrl(ctx.owner, app), 'Source on GitHub', { class: 'btn' }),
     ),
     h('p', { class: 'muted small', text: `Updated ${app.updated} · Added ${app.added}` }),
   );

@@ -39,7 +39,7 @@ describe('detail panel', () => {
     expect(panel.textContent).toContain('Install on Chrome');
     expect(panel.querySelectorAll('.steps li').length).toBe(3);
     expect(panel.textContent).toContain('#offline');
-    expect(panel.querySelector('a[href^="https://github.com/thomascherickal/Demo-App"]')).not.toBeNull();
+    expect(panel.querySelector('a[href^="https://github.com"]')).toBeNull();
     const open = panel.querySelector('.btn--primary');
     open.addEventListener('click', (e) => e.preventDefault());
     click(open);

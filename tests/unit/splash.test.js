@@ -66,14 +66,13 @@ describe('showSplash', () => {
     expect(node()).toBeNull();
     expect(settle).toHaveBeenCalledTimes(2);
   });
-  it('reapplies the look on show and updates its tagline', () => {
+  it('reapplies the look on show and shows its tagline', () => {
     const splash = showSplash(window, () => 'dark');
     vi.advanceTimersByTime(TIMING.step * 2);
     root().dataset.theme = 'dark';
     splash.reapply();
     expect(root().dataset.theme).toBe('playful');
-    splash.setTagline('9 apps by Thomas Cherickal');
-    expect(document.querySelector('.splash__tagline').textContent).toBe('9 apps by Thomas Cherickal');
+    expect(document.querySelector('.splash__tagline').textContent).toBe('Apps by Thomas Cherickal | The Digital Futurist | Generative AI Consultant');
   });
   it('honours custom timings', () => {
     showSplash(window, () => 'dark', { step: 10, hold: 0, fade: 0 });
@@ -87,7 +86,7 @@ describe('showSplash', () => {
     expect(window.matchMedia).toHaveBeenCalledWith('(prefers-reduced-motion: reduce)');
     expect(node()).toBeNull();
     await expect(splash.done).resolves.toBeUndefined();
-    for (const fn of [splash.skip, splash.reapply, splash.setTagline]) expect(fn()).toBeUndefined();
+    for (const fn of [splash.skip, splash.reapply]) expect(fn()).toBeUndefined();
     expect(setItem).not.toHaveBeenCalled();
   });
   it('runs when matchMedia says motion is fine', () => {
