@@ -17,7 +17,7 @@ flowchart LR
 ## After every commit
 
 1. `npm run test:coverage`: all suites pass at 100% coverage.
-2. `npm run test:e2e`: Playwright passes on desktop and mobile.
+2. `npm run test:e2e`: Playwright passes on desktop, phone and tablet (portrait and landscape).
 3. `CI_REPORT=1 npm test && node scripts/update-test-times.mjs`: suite under 30 minutes, timings recorded.
 4. `npm run lint`: ESLint, the 100-line limit and zero duplicates.
 5. `npm run format:check`, `npm run validate`, `npm run check:docs`.

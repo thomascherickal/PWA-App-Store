@@ -11,7 +11,7 @@ Rules for every coding agent and contributor on the PWA App Store.
 ## Testing and coverage
 
 - 100% pass rate and 100% statement, branch, function and line coverage (`npm run test:coverage`).
-- Suites: unit, integration, smoke, security, performance (Vitest) and end-to-end (Playwright, desktop and mobile, all six looks).
+- Suites: unit, integration, smoke, security, performance (Vitest) and end-to-end (Playwright, desktop, phone and tablet in portrait and landscape, all six looks).
 - Cover functional, edge-case and regression scenarios. The whole suite must stay under 30 minutes; keep `test-time-report.md` current.
 
 ## Code quality

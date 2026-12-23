@@ -1,13 +1,15 @@
-/* The app grid: two square cards per row, one per row on phones. Themed only through CSS variables. */
+/* The app grid: two square cards per row on desktops and landscape tablets, one per row below 900 px. Themed only through CSS variables. */
 .grid {
   display: grid;
   gap: clamp(16px, 2.4vw, 28px);
   grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: start;
 }
-@media (max-width: 680px) {
+/* Tablets in portrait and phones: one square per row, capped so it never gets oversized. */
+@media (max-width: 899px) {
   .grid {
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: minmax(0, 560px);
+    justify-content: center;
   }
 }
 .app-card {
@@ -104,4 +106,36 @@
   font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+/* Small squares (tablets in portrait, phones): a tighter layout so the footer always fits. */
+@container (max-width: 480px) {
+  .app-card__head {
+    align-items: center;
+  }
+  .app-card .app-icon {
+    width: 48px;
+    height: 48px;
+  }
+  .app-card__name {
+    font-size: 1.1rem;
+  }
+  .app-card__tagline {
+    font-size: 0.85rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .app-card__summary {
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+  .app-card__actions .btn {
+    padding: 6px 12px;
+  }
+}
+/* The smallest phones: drop the tagline so the summary keeps a few lines. */
+@container (max-width: 300px) {
+  .app-card__tagline {
+    display: none;
+  }
 }

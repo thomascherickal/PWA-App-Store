@@ -68,7 +68,7 @@ flowchart LR
 npm install          # dev tools only; the store itself has no runtime dependencies
 npm run serve        # http://localhost:4173/
 npm test             # unit, integration, smoke, security and performance suites
-npm run test:e2e     # Playwright on desktop and mobile
+npm run test:e2e     # Playwright on desktop, phone and tablet (portrait and landscape)
 npm run add-app -- Budget-Tracker   # add a repo to the catalog
 ```
 
@@ -144,4 +144,4 @@ MIT © Thomas Cherickal.
 
 Cards show a short summary with a **Read more** link to a longer write-up rendered from Markdown. The six looks (Light, Dark, Playful, Professional, Artistic, Techno) can be switched from the header on the main page and from a swatch row inside every app's details panel.
 
-Apps sit two to a row on perfectly square cards (one per row on phones, still square). Each look has its own bold three-colour gradient (`styles/glass.css`). Cards, the header, the search panel, chips and footer are see-through glass with a glowing gradient border (`styles/glass-cards.css`), and every piece of text sits on glass, never on the bare gradient. The glow colours are tuned so that all text stays at 4.5:1 or better in every look, and `tests/unit/glass-contrast.test.js` checks the worst blend. On a small square the summary fades out at the bottom, and **Read more** has the full text.
+Apps sit two to a row on perfectly square cards on desktops and landscape tablets. Below 900 px (portrait tablets and phones) there is one square per row, at most 560 px wide, and small squares switch to a tighter layout so the buttons always fit. `tests/e2e/layout.spec.js` checks this on desktop, phone and tablet in every look. Each look has its own bold three-colour gradient (`styles/glass.css`). Cards, the header, the search panel, chips and footer are see-through glass with a glowing gradient border (`styles/glass-cards.css`), and every piece of text sits on glass, never on the bare gradient. The glow colours are tuned so that all text stays at 4.5:1 or better in every look, and `tests/unit/glass-contrast.test.js` checks the worst blend. On a small square the summary fades out at the bottom, and **Read more** has the full text.
