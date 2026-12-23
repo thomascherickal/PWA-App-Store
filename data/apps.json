@@ -52,10 +52,11 @@
       "repo": "ats-resume-builder-pro",
       "url": "https://thomascherickal.github.io/ats-resume-builder-pro/",
       "category": "Career",
-      "tags": ["resume", "ats", "jobs", "pdf"],
-      "pwa": false,
+      "tags": ["resume", "ats", "jobs", "pdf", "offline"],
+      "pwa": true,
       "updated": "2026-11-23",
-      "added": "2026-12-23"
+      "added": "2026-12-23",
+      "icon": "https://thomascherickal.github.io/ats-resume-builder-pro/icons/icon-192.png"
     },
     {
       "slug": "linkedin-profile-score",
@@ -65,10 +66,11 @@
       "repo": "LinkedIn-Profile-Score-App",
       "url": "https://thomascherickal.github.io/LinkedIn-Profile-Score-App/",
       "category": "Career",
-      "tags": ["linkedin", "profile", "branding"],
-      "pwa": false,
+      "tags": ["linkedin", "profile", "branding", "offline"],
+      "pwa": true,
       "updated": "2026-11-20",
-      "added": "2026-12-23"
+      "added": "2026-12-23",
+      "icon": "https://thomascherickal.github.io/LinkedIn-Profile-Score-App/icons/icon-192.png"
     },
     {
       "slug": "tech-jobs-roadmap",
@@ -78,10 +80,11 @@
       "repo": "Tech-Jobs-RoadMap-App",
       "url": "https://thomascherickal.github.io/Tech-Jobs-RoadMap-App/",
       "category": "Career",
-      "tags": ["roadmap", "ai-careers", "learning"],
-      "pwa": false,
+      "tags": ["roadmap", "ai-careers", "learning", "offline"],
+      "pwa": true,
       "updated": "2026-11-20",
-      "added": "2026-12-23"
+      "added": "2026-12-23",
+      "icon": "https://thomascherickal.github.io/Tech-Jobs-RoadMap-App/icons/icon-192.png"
     },
     {
       "slug": "ai-tool-finder",
@@ -91,10 +94,11 @@
       "repo": "Top-10-AI-Tools-Finder-App",
       "url": "https://thomascherickal.github.io/Top-10-AI-Tools-Finder-App/",
       "category": "AI Tools",
-      "tags": ["ai", "tools", "recommendations"],
-      "pwa": false,
+      "tags": ["ai", "tools", "recommendations", "offline"],
+      "pwa": true,
       "updated": "2026-11-20",
-      "added": "2026-12-23"
+      "added": "2026-12-23",
+      "icon": "https://thomascherickal.github.io/Top-10-AI-Tools-Finder-App/icons/icon-192.png"
     },
     {
       "slug": "inbound-signal-scorer",
@@ -104,10 +108,11 @@
       "repo": "inbound-signal-scorer",
       "url": "https://thomascherickal.github.io/inbound-signal-scorer/",
       "category": "Career",
-      "tags": ["linkedin", "recruiting", "scoring"],
-      "pwa": false,
+      "tags": ["linkedin", "recruiting", "scoring", "offline"],
+      "pwa": true,
       "updated": "2026-11-21",
-      "added": "2026-12-23"
+      "added": "2026-12-23",
+      "icon": "https://thomascherickal.github.io/inbound-signal-scorer/icons/icon-192.png"
     }
   ]
 }
