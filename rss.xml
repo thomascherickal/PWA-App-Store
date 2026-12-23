@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>PWA App Store · Thomas Cherickal</title>
+    <link>https://thomascherickal.github.io/PWA-App-Store/</link>
+    <description>New apps in the store.</description>
+    <item><title>AI Role Roadmap Generator</title><link>https://thomascherickal.github.io/Tech-Jobs-RoadMap-App/</link><guid isPermaLink="false">tech-jobs-roadmap</guid><description>A 12-month upskilling roadmap into AI roles.</description><pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate></item>
+    <item><title>AI Tool Finder 2026</title><link>https://thomascherickal.github.io/Top-10-AI-Tools-Finder-App/</link><guid isPermaLink="false">ai-tool-finder</guid><description>Find the top 10 AI tools for your job.</description><pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate></item>
+    <item><title>ATS Resume Builder Pro</title><link>https://thomascherickal.github.io/ats-resume-builder-pro/</link><guid isPermaLink="false">ats-resume-builder-pro</guid><description>ATS-optimised resumes with live scoring.</description><pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate></item>
+    <item><title>Custom Newsletter Creator</title><link>https://thomascherickal.github.io/custom-newsletter-creator/</link><guid isPermaLink="false">custom-newsletter-creator</guid><description>Build a newsletter on any topic in six stages.</description><pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate></item>
+    <item><title>Inbound Readiness Scorer</title><link>https://thomascherickal.github.io/inbound-signal-scorer/</link><guid isPermaLink="false">inbound-signal-scorer</guid><description>Score how ready your profile is for inbound offers.</description><pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate></item>
+    <item><title>LinkedIn Authority &amp; Identity Suite</title><link>https://thomascherickal.github.io/LinkedIn-Profile-Score-App/</link><guid isPermaLink="false">linkedin-profile-score</guid><description>Score and sharpen your LinkedIn profile.</description><pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate></item>
+    <item><title>Sovereign Budget</title><link>https://thomascherickal.github.io/Budget-Tracker/</link><guid isPermaLink="false">budget-tracker</guid><description>Secure, cache-first monthly budget tracker.</description><pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate></item>
+    <item><title>Uriel</title><link>https://thomascherickal.github.io/uriel/</link><guid isPermaLink="false">uriel</guid><description>Local-first personal assistant for deadlines, habits and focus.</description><pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate></item>
+  </channel>
+</rss>

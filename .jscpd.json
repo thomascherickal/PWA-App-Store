@@ -1,0 +1,9 @@
+{
+  "threshold": 0,
+  "minTokens": 60,
+  "reporters": ["console"],
+  "ignore": ["**/node_modules/**", "**/coverage/**", "**/*.json", "**/*.md", "**/playwright-report/**", "**/test-results/**"],
+  "absolute": false,
+  "gitignore": true,
+  "format": ["javascript"]
+}

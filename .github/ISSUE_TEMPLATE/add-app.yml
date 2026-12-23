@@ -1,0 +1,22 @@
+name: Add an app
+description: List one of my PWAs or web apps in the store
+title: 'Add app: '
+labels: [add-app]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Repository name
+      description: The repo under github.com/thomascherickal, e.g. Budget-Tracker
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [Productivity, Content, Finance, Career, AI Tools, Learning, Utilities]
+  - type: input
+    id: tags
+    attributes:
+      label: Tags
+      description: Comma-separated, e.g. budget, offline

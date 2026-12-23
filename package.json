@@ -1,0 +1,41 @@
+{
+  "name": "pwa-app-store",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One installable store for all of Thomas Cherickal's PWAs, hosted on GitHub Pages.",
+  "license": "MIT",
+  "author": "Thomas Cherickal",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "playwright test --trace off",
+    "lint": "eslint . && node scripts/check-lines.mjs && jscpd --config .jscpd.json",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check:docs": "node scripts/check-mermaid.mjs",
+    "validate": "node scripts/validate-catalog.mjs",
+    "add-app": "node scripts/add-app.mjs",
+    "discover": "node scripts/discover.mjs",
+    "health": "node scripts/health-check.mjs",
+    "feeds": "node scripts/build-feeds.mjs",
+    "metrics": "node scripts/update-metrics.mjs",
+    "gate": "npm run lint && npm run format:check && npm run validate && npm run check:docs && npm run test:coverage && npm run test:e2e",
+    "prepare": "git config core.hooksPath .githooks || true"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.63.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "jscpd": "^5.4.4",
+    "jsdom": "^31.3.0",
+    "prettier": "^3.10.3",
+    "vitest": "^5.1.2"
+  }
+}

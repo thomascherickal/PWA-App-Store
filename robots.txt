@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thomascherickal.github.io/PWA-App-Store/sitemap.xml
