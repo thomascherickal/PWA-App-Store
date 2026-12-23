@@ -1,0 +1,195 @@
+/* The launch splash (src/splash.js): a full-screen glass veil over the store that shows every look
+   in turn, then settles on the visitor's own look and fades. The look colours are registered as
+   colours, so while the splash runs (html.is-splashing) the page and the veil blend smoothly from
+   one look to the next instead of jumping. */
+@property --glow-1 {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: transparent;
+}
+@property --glow-2 {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: transparent;
+}
+@property --glow-3 {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: transparent;
+}
+@property --bg-canvas {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #171c26;
+}
+@property --edge-2 {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: transparent;
+}
+@property --edge-3 {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: transparent;
+}
+html.is-splashing {
+  transition:
+    --glow-1 0.34s ease,
+    --glow-2 0.34s ease,
+    --glow-3 0.34s ease,
+    --bg-canvas 0.34s ease,
+    --edge-2 0.34s ease,
+    --edge-3 0.34s ease;
+}
+html.is-splashing body {
+  overflow: hidden;
+}
+.splash {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: max(24px, env(safe-area-inset-top)) 24px max(24px, env(safe-area-inset-bottom));
+  background:
+    radial-gradient(60vmax 50vmax at 15% 10%, color-mix(in srgb, var(--glow-1) 85%, transparent), transparent 65%),
+    radial-gradient(55vmax 45vmax at 90% 25%, color-mix(in srgb, var(--glow-2) 85%, transparent), transparent 65%),
+    radial-gradient(60vmax 50vmax at 40% 100%, color-mix(in srgb, var(--glow-3) 85%, transparent), transparent 65%),
+    color-mix(in srgb, var(--bg-canvas) 55%, transparent);
+  -webkit-backdrop-filter: blur(28px) saturate(170%);
+  backdrop-filter: blur(28px) saturate(170%);
+  cursor: pointer;
+  animation: splash-in 0.35s ease both;
+  transition:
+    opacity 0.42s ease,
+    transform 0.42s ease;
+}
+.splash.is-leaving {
+  opacity: 0;
+  transform: scale(1.03);
+  pointer-events: none;
+}
+.splash__pane {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  width: min(380px, 100%);
+  padding: 40px 32px 30px;
+  border-radius: 28px;
+  text-align: center;
+  color: var(--ink-primary);
+  background:
+    linear-gradient(150deg, rgba(255, 255, 255, var(--glass-sheen)), transparent 45%),
+    color-mix(in srgb, var(--bg-surface) calc(var(--glass-alpha) * 100%), transparent);
+  -webkit-backdrop-filter: blur(22px) saturate(180%);
+  backdrop-filter: blur(22px) saturate(180%);
+  box-shadow:
+    0 30px 80px -24px color-mix(in srgb, var(--glow-1) 80%, transparent),
+    0 12px 32px rgba(0, 0, 0, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, calc(var(--glass-sheen) + 0.1));
+  animation: splash-rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+/* Gradient glass border, as on the cards. */
+.splash__pane::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  padding: 1.5px;
+  border-radius: inherit;
+  background: linear-gradient(135deg, var(--edge-1), var(--edge-2) 45%, var(--edge-3));
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+.splash__icon {
+  width: 112px;
+  height: 112px;
+  margin-bottom: 10px;
+  border-radius: 26px;
+  filter: drop-shadow(0 14px 28px color-mix(in srgb, var(--glow-2) 70%, transparent));
+  animation: splash-float 2.4s ease-in-out infinite;
+}
+.splash__name {
+  margin: 0;
+  font-size: clamp(1.6rem, 6vw, 2rem);
+  font-weight: 750;
+  letter-spacing: -0.02em;
+}
+.splash__tagline {
+  margin: 0 0 14px;
+  color: var(--ink-secondary);
+}
+.splash__look {
+  min-height: 2.2em;
+  margin: 0;
+}
+.splash__look span {
+  display: inline-block;
+  padding: 5px 16px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-brass);
+  background: color-mix(in srgb, var(--bg-surface) 70%, transparent);
+  border: 1px solid color-mix(in srgb, var(--edge-2) 70%, transparent);
+  animation: splash-look 0.3s ease both;
+}
+.splash__dots {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+.splash__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ink-muted) 45%, transparent);
+  transition:
+    width 0.3s ease,
+    background-color 0.3s ease;
+}
+.splash__dot.is-on {
+  width: 22px;
+  background: linear-gradient(90deg, var(--edge-2), var(--edge-3));
+}
+@keyframes splash-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes splash-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+}
+@keyframes splash-look {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@keyframes splash-float {
+  50% {
+    transform: translateY(-6px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .splash {
+    display: none;
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .splash,
+  .splash__pane {
+    background: var(--bg-surface);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}

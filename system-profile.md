@@ -12,6 +12,8 @@ flowchart LR
   class T,P,B,L,R p
 ```
 
+Launch splash: it runs once per launch for about 3 seconds and uses only CSS transitions and timers, with no GPU work beyond the browser's own compositing of the blurred glass. It is skipped with reduced motion.
+
 <!-- profile:start -->
 _Filled in by the first profiled run._
 <!-- profile:end -->

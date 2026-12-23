@@ -90,7 +90,7 @@ flowchart LR
 ## Features
 
 - **Searchable cards** with instant fuzzy search across names, tags, categories and descriptions, category chips with counts, sorting and an "Installable only" switch.
-- **Six looks** from Uriel: Light, Dark, Playful, Professional, Artistic and Techno. Press <kbd>T</kbd> or the ◐ button to step through them; every colour pair is contrast-tested.
+- **Six looks** from Uriel: Light, Dark, Playful, Professional, Artistic and Techno. Dark is the default. Press <kbd>T</kbd> or the ◐ button to step through them; every colour pair is contrast-tested.
 - **Honest install flow**: browsers only install a PWA from its own page, so each app's details give the exact steps for Chrome, Edge, Android, Samsung Internet, iPhone, iPad and Safari.
 - **The store is a PWA itself**: installable, works offline from its cache, and fetches the catalog fresh when online.
 - **Favourites and "Jump back in"** for recently opened apps, kept on your device only.
@@ -145,3 +145,25 @@ MIT © Thomas Cherickal.
 Cards show a short summary with a **Read more** link to a longer write-up rendered from Markdown. The six looks (Light, Dark, Playful, Professional, Artistic, Techno) can be switched from the header on the main page and from a swatch row inside every app's details panel.
 
 Apps sit two to a row on perfectly square cards on desktops and landscape tablets. Below 900 px (portrait tablets and phones) there is one square per row, at most 560 px wide, and small squares switch to a tighter layout so the buttons always fit. `tests/e2e/layout.spec.js` checks this on desktop, phone and tablet in every look. Each look has its own bold three-colour gradient (`styles/glass.css`). Cards, the header, the search panel, chips and footer are see-through glass with a glowing gradient border (`styles/glass-cards.css`), and every piece of text sits on glass, never on the bare gradient. The glow colours are tuned so that all text stays at 4.5:1 or better in every look, and `tests/unit/glass-contrast.test.js` checks the worst blend. On a small square the summary fades out at the bottom, and **Read more** has the full text.
+
+## Splash screen and default look
+
+**Dark is the default.** Anyone who has never picked a look gets Dark, whatever their system's light or dark setting. A look you pick is saved on your device and used from then on.
+
+Every launch opens with a splash (`src/splash.js`, `src/ui/splash.js`, `styles/splash.css`): the store's icon, its name and the number of apps on a glass pane over the page. The splash shows each of the six looks in picker order for 380 ms, blending the page's gradients smoothly from one to the next, then settles on your own look (Dark if you never chose one), holds for 320 ms and fades out in 420 ms, about 3 seconds in all. A click, tap or any key skips straight to the fade. The looks it shows are never saved. With reduced motion turned on, no splash is shown. The splash is hidden from screen readers, since the header says the same, and it is removed from the page when it ends.
+
+```mermaid
+flowchart LR
+  A[Launch] --> B{Reduced motion?}
+  B -- yes --> F[Your look]
+  B -- no --> C[Six looks, 380 ms each]
+  C --> D[Your look, Dark by default]
+  C -- click or key --> D
+  D --> E[Fade out, splash removed]
+  classDef start fill:#1e2431,stroke:#e0ac6a,color:#e8ecf2
+  classDef look fill:#7c3aed,stroke:#22d3ee,color:#ffffff
+  classDef done fill:#046049,stroke:#43d7b2,color:#ffffff
+  class A,B start
+  class C,D look
+  class E,F done
+```

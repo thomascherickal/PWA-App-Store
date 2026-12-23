@@ -6,13 +6,15 @@ import { watchRoute } from './router.js';
 import { bindShortcuts } from './shortcuts.js';
 import { registerWorker, wireInstallButton } from './pwa.js';
 import { createApp } from './app.js';
+import { showSplash } from './splash.js';
 
 /** Starts the store on a page; every outside dependency can be swapped in tests. */
 export async function start(win = globalThis.window, fetcher = globalThis.fetch) {
   const doc = win.document;
   const slot = (id) => doc.getElementById(id);
-  const [{ apps }, health] = await Promise.all([loadCatalog('data/apps.json', fetcher), loadHealth('data/health.json', fetcher)]);
   const state = createState();
+  const splash = showSplash(win, () => initialTheme(state.theme()));
+  const [{ apps }, health] = await Promise.all([loadCatalog('data/apps.json', fetcher), loadHealth('data/health.json', fetcher)]);
   const slots = {
     toolbar: slot('toolbar'),
     chips: slot('chips'),
@@ -33,8 +35,10 @@ export async function start(win = globalThis.window, fetcher = globalThis.fetch)
     fetcher,
     nav: win.navigator,
     platform: detectPlatform(win.navigator.userAgent, win.navigator.maxTouchPoints),
-    theme: initialTheme(state.theme(), win.matchMedia?.bind(win)),
+    theme: initialTheme(state.theme()),
   });
+  splash.reapply();
+  splash.setTagline(`${apps.length} apps by Thomas Cherickal`);
   watchRoute(app.showRoute, win);
   bindShortcuts(app.actions, doc);
   wireInstallButton(slot('install-store'), win);

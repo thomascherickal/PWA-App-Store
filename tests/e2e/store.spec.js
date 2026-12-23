@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { openStore } from './open-store.js';
+import { openStore, skipSplash } from './open-store.js';
 
 test.beforeEach(({ page }) => openStore(page));
 
@@ -20,6 +20,7 @@ test('lists every app with search, filters and details', async ({ page }) => {
 
 test('deep links open the details panel', async ({ page }) => {
   await page.goto('/#/app/budget-tracker');
+  await skipSplash(page);
   await expect(page.getByRole('dialog')).toContainText('Sovereign Budget');
   await expect(page.locator('.steps li').first()).toBeVisible();
 });
@@ -27,6 +28,7 @@ test('deep links open the details panel', async ({ page }) => {
 test('favourites survive a reload', async ({ page }) => {
   await page.locator('.app-card').first().locator('.fav').click();
   await page.reload();
+  await skipSplash(page);
   await page.check('#fav-only');
   await expect(page.locator('.app-card')).toHaveCount(1);
 });

@@ -26,16 +26,16 @@ _Updated 2026-12-23_
 
 | Group | Files | Lines |
 | --- | --- | --- |
-| Tests: E2E (Playwright) | 4 | 84 |
-| Tests: unit, integration, smoke, security, performance | 30 | 1719 |
-| JavaScript: app (src) | 24 | 875 |
-| JavaScript: tooling (scripts, config) | 21 | 636 |
-| CSS | 4 | 572 |
-| HTML | 2 | 127 |
-| JSON and manifests | 7 | 254 |
-| Markdown | 9 | 434 |
+| Tests: E2E (Playwright) | 6 | 183 |
+| Tests: unit, integration, smoke, security, performance | 35 | 2036 |
+| JavaScript: app (src) | 31 | 1126 |
+| JavaScript: tooling (scripts, config) | 21 | 641 |
+| CSS | 9 | 1177 |
+| HTML | 2 | 134 |
+| JSON and manifests | 8 | 226 |
+| Markdown | 18 | 785 |
 | YAML (CI) | 4 | 120 |
-| **Total** | **105** | **4821** |
+| **Total** | **134** | **6428** |
 <!-- lines:end -->
 
 ## Coverage
