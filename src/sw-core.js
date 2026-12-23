@@ -1,7 +1,7 @@
 /** Offline support for the store: the shell is cached, the catalog is fetched fresh when online. */
 import { SHELL } from './sw-shell.js';
 
-export const VERSION = 'pwa-store-v4';
+export const VERSION = 'pwa-store-v5';
 export { SHELL };
 /** Fresh from the network, falling back to the cache when offline. */
 export async function networkFirst(request, caches, fetcher) {

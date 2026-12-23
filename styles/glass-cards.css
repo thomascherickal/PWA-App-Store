@@ -1,0 +1,113 @@
+/* Full glass on cards, the header, the controls panel, chips and footer: see-through, blurred,
+   with a glowing gradient border. Every piece of text on the page sits on glass, never on the
+   bare gradient. The colours come from the look's --glow-* and --edge-* values in glass.css. */
+.card,
+.controls,
+.footer,
+.topbar,
+.recent__item,
+#count > p,
+.section-title {
+  background-color: color-mix(in srgb, var(--bg-surface) calc(var(--glass-alpha) * 100%), transparent);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(180%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(180%);
+}
+.card,
+.controls,
+.footer {
+  position: relative;
+  border-color: transparent;
+  box-shadow:
+    var(--shadow-card),
+    0 18px 50px -20px color-mix(in srgb, var(--glow-1) 60%, transparent),
+    inset 0 1px 0 rgba(255, 255, 255, var(--glass-sheen));
+}
+/* The gradient border: a ring masked out of a gradient-filled layer. */
+.card::after,
+.controls::after,
+.footer::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  padding: 1.5px;
+  border-radius: inherit;
+  background: linear-gradient(135deg, var(--edge-1), var(--edge-2) 45%, var(--edge-3));
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+.detail {
+  --glass-alpha: 0.9;
+}
+.controls {
+  padding: 16px;
+  margin-bottom: 18px;
+  border-radius: calc(16px + var(--radius-boost, 0px));
+}
+.controls .chips {
+  margin-bottom: 0;
+}
+.footer {
+  max-width: 1280px;
+  margin: 32px auto 24px;
+  border-top: 0;
+  border-radius: 16px;
+}
+#count > p,
+.section-title {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: 999px;
+}
+.app-card {
+  background-image:
+    linear-gradient(150deg, rgba(255, 255, 255, var(--glass-sheen)), transparent 40%),
+    radial-gradient(110% 80% at 100% 0%, color-mix(in srgb, var(--glow-2) 22%, transparent), transparent 60%),
+    radial-gradient(100% 70% at 0% 100%, color-mix(in srgb, var(--glow-1) 22%, transparent), transparent 65%);
+}
+.app-card::before {
+  display: none;
+}
+.app-card:hover,
+.app-card:focus-within {
+  transform: translateY(-4px);
+  box-shadow:
+    var(--shadow-card),
+    0 24px 60px -18px color-mix(in srgb, var(--glow-2) 70%, transparent),
+    inset 0 1px 0 rgba(255, 255, 255, var(--glass-sheen));
+}
+.topbar {
+  border-bottom-color: transparent;
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--edge-2) 55%, transparent);
+}
+.recent__item {
+  border-color: color-mix(in srgb, var(--edge-2) 50%, transparent);
+}
+/* Where blur is missing, or the person asks for less transparency, fall back to the solid surface. */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .card,
+  .controls,
+  .footer,
+  .topbar,
+  .recent__item,
+  #count > p,
+  .section-title {
+    background-color: var(--bg-surface);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .card,
+  .controls,
+  .footer,
+  .topbar,
+  .recent__item,
+  #count > p,
+  .section-title {
+    background-color: var(--bg-surface);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
