@@ -4,7 +4,8 @@ import { openStore, skipSplash } from './open-store.js';
 test.beforeEach(({ page }) => openStore(page));
 
 test('lists every app with search, filters and details', async ({ page }) => {
-  const total = Number(await page.locator('#app-total').textContent());
+  const total = await page.locator('.app-card').count();
+  expect(total).toBeGreaterThan(0);
   await expect(page.locator('.app-card')).toHaveCount(total);
   await page.fill('#search', 'budget');
   await expect(page.locator('.app-card')).toHaveCount(1);

@@ -5,7 +5,7 @@ import { THEMES } from '../themes.js';
     It repeats what the header says, so it is hidden from screen readers. */
 export function splashView() {
   const look = h('p', { class: 'splash__look' });
-  const tagline = h('p', { class: 'splash__tagline', text: 'Every app by Thomas Cherickal' });
+  const tagline = h('p', { class: 'splash__tagline', text: 'Apps by Thomas Cherickal | The Digital Futurist | Generative AI Consultant' });
   const dots = THEMES.map((t) => h('span', { class: 'splash__dot', dataset: { look: t.id } }));
   const node = h(
     'div',
@@ -25,8 +25,5 @@ export function splashView() {
     look.replaceChildren(h('span', { text: theme.label }));
     for (const dot of dots) dot.classList.toggle('is-on', dot.dataset.look === theme.id);
   };
-  const setTagline = (text) => {
-    tagline.textContent = text;
-  };
-  return { node, show, setTagline };
+  return { node, show };
 }

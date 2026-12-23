@@ -21,7 +21,7 @@ test('a new visitor sees every look, then the store settles on Dark', async ({ p
   const splash = page.locator('.splash');
   await expect(splash).toBeVisible();
   await expect(splash.locator('.splash__name')).toHaveText('PWA App Store');
-  await expect(splash.locator('.splash__tagline')).toContainText('apps by Thomas Cherickal');
+  await expect(splash.locator('.splash__tagline')).toContainText('The Digital Futurist');
   await expect(splash).toHaveCount(0, { timeout: 6000 });
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
   const seen = await page.evaluate(() => window.__looks);

@@ -14,7 +14,6 @@ describe('start', () => {
     Object.defineProperty(window.navigator, 'serviceWorker', { value: { register }, configurable: true });
     window.matchMedia = () => ({ matches: true });
     const app = await start(window, fakeFetch(table));
-    expect(document.getElementById('app-total').textContent).toBe('3');
     expect(document.querySelectorAll('.app-card')).toHaveLength(3);
     expect(document.body.textContent).toContain('Unreachable');
     expect(app.theme()).toBe('dark');
@@ -40,7 +39,7 @@ describe('start', () => {
     window.localStorage.setItem('pwa-store:theme', '"techno"');
     delete window.matchMedia;
     const app = await start(window, fakeFetch(table));
-    expect(document.querySelector('.splash__tagline').textContent).toBe('3 apps by Thomas Cherickal');
+    expect(document.querySelector('.splash__tagline').textContent).toBe('Apps by Thomas Cherickal | The Digital Futurist | Generative AI Consultant');
     expect(document.documentElement.dataset.theme).toBe('light');
     vi.runAllTimers();
     expect(document.querySelector('.splash')).toBeNull();

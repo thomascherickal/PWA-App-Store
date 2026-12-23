@@ -9,7 +9,6 @@ export const uiCtx = (overrides = {}) => ({
   health: {},
   today: new Date('2026-12-28T00:00:00Z'),
   platform: 'chrome',
-  owner: 'thomascherickal',
   nav: { share: vi.fn(async () => {}), clipboard: { writeText: vi.fn(async () => {}) } },
   onClose: vi.fn(),
   theme: 'light',
