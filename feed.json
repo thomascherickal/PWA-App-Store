@@ -97,7 +97,7 @@
     },
     {
       "id": "rust-ai-learning-path",
-      "url": "https://thomascherickal.github.io/Rust-AI-Learning-Path/rust-ai-learning/",
+      "url": "https://thomascherickal.github.io/Rust-AI-Learning-Path/",
       "title": "Rust AI Learning Path",
       "summary": "A 150-day path through Rust, AI and Go engineering.",
       "content_text": "A 150-day learning platform for Rust, Python, PyTorch, LLM engineering, AI agents, Go and MLOps, with a daily syllabus, progress tracking and capstone projects. Works offline once installed.",
