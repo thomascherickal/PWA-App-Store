@@ -6,33 +6,52 @@ import { themeTokens, parseColour, contrast, over } from '../helpers/colour.js';
 
 const read = (f) => readFileSync(join(process.cwd(), 'styles', f), 'utf8');
 const tokens = themeTokens(['tokens.css', 'themes.css'].map(read).join('\n'));
-const glass = read('glass.css');
-const num = (re) => Number(re.exec(glass)[1]);
-const alpha = num(/--glass-alpha:\s*([\d.]+)/);
-const tint = num(/--glass-tint:\s*([\d.]+)%/) / 100;
-const sheens = [...glass.matchAll(/--glass-sheen:\s*([\d.]+)/g)].map((m) => Number(m[1]));
-const DARK = new Set([...glass.matchAll(/\[data-theme='([a-z]+)'\]/g)].map((m) => m[1]));
-const scale = ([r, g, b, a], k) => [r, g, b, a * k];
+const glow = {};
+for (const [, selectors, body] of read('glass.css').matchAll(/([^{}]+)\{([^}]*--glow-1[^}]*)\}/g)) {
+  const vars = Object.fromEntries([...body.matchAll(/(--[\w-]+):\s*([^;]+);/g)].map((m) => [m[1], m[2].trim()]));
+  for (const id of selectors.matchAll(/data-theme='([a-z]+)'/g)) glow[id[1]] = vars;
+}
+const DIALOG = Number(/\.detail\s*\{\s*--glass-alpha:\s*([\d.]+)/.exec(read('glass-cards.css'))[1]);
 const TEXT = ['--ink-primary', '--ink-secondary', '--ink-muted', '--accent-cobalt', '--accent-brass'];
-const SOFT = ['--accent-cobalt-soft', '--accent-brass-soft', '--accent-emerald-soft'];
+const CARD_TINT = 0.22;
+const pct = (v) => parseFloat(v) / 100;
+const solid = (hex, a = 1) => [...parseColour(hex).slice(0, 3), a];
 
-/** Every background a card's text can sit on: tinted page, frosted surface, card tint, then the sheen or not. */
-function glassBackgrounds(t, id) {
-  const c = (name) => parseColour(t[name]);
-  const pages = [c('--bg-canvas'), ...SOFT.map((s) => over(c(s), c('--bg-canvas')))];
-  const frosted = pages.map((p) => over([...c('--bg-surface').slice(0, 3), alpha], p));
-  const tinted = frosted.flatMap((f) => [f, ...SOFT.map((s) => over(scale(c(s), tint), f))]);
-  const sheen = [255, 255, 255, DARK.has(id) ? sheens[1] : sheens[0]];
-  return tinted.flatMap((b) => [b, over(sheen, b)]);
+/** The page at its strongest: each glow colour at full strength over the canvas, and the bare canvas. */
+function pages(t, g) {
+  const canvas = parseColour(t['--bg-canvas']);
+  return [canvas, ...['--glow-1', '--glow-2', '--glow-3'].map((k) => over(solid(g[k], pct(g['--glow-strength'])), canvas))];
 }
 
-describe('glass cards keep text readable', () => {
-  it('keeps most of the solid surface', () => expect(alpha).toBeGreaterThanOrEqual(0.75));
+/** Every background card text can sit on: glass over each page colour, then a card tint and the sheen or not. */
+function cardBackgrounds(t, g, alpha) {
+  const glass = pages(t, g).map((p) => over(solid(t['--bg-surface'], alpha), p));
+  const tinted = glass.flatMap((b) => [b, ...['--glow-1', '--glow-2'].map((k) => over(solid(g[k], CARD_TINT), b))]);
+  return tinted.flatMap((b) => [b, over([255, 255, 255, Number(g['--glass-sheen'])], b)]);
+}
+
+const worst = (fg, bgs) => Math.min(...bgs.map((bg) => contrast(parseColour(fg), bg)));
+
+describe('bold glass keeps text readable', () => {
+  it('sets glow colours for every look', () => expect(Object.keys(glow).sort()).toEqual(THEMES.map((th) => th.id).sort()));
   describe.each(THEMES.map((th) => th.id))('%s', (id) => {
-    const t = tokens[id];
-    it.each(TEXT)('%s is at least 4.5:1 on every glass blend', (fg) => {
-      const worst = Math.min(...glassBackgrounds(t, id).map((bg) => contrast(parseColour(t[fg]), bg)));
-      expect(worst).toBeGreaterThanOrEqual(4.5);
+    const [t, g] = [tokens[id], glow[id]];
+    it.each(TEXT)('%s is at least 4.5:1 on every glass card blend', (fg) => {
+      expect(worst(t[fg], cardBackgrounds(t, g, Number(g['--glass-alpha'])))).toBeGreaterThanOrEqual(4.5);
+    });
+    it('chip text on the glass controls panel is at least 4.5:1', () => {
+      const panel = pages(t, g).map((p) => over(solid(t['--bg-surface'], Number(g['--glass-alpha'])), p));
+      expect(
+        worst(
+          t['--ink-secondary'],
+          panel.map((b) => over(parseColour(t['--accent-cobalt-soft']), b)),
+        ),
+      ).toBeGreaterThanOrEqual(4.5);
+    });
+    it('the details panel stays readable over the dimmed page', () => {
+      const dimmed = pages(t, g).map((p) => over([0, 0, 0, 0.5], p));
+      const bgs = dimmed.map((p) => over(solid(t['--bg-surface'], DIALOG), p));
+      expect(worst(t['--ink-secondary'], bgs)).toBeGreaterThanOrEqual(4.5);
     });
   });
 });

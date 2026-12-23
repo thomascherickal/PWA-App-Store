@@ -20,6 +20,7 @@ export const SHELL = [
   'styles/components.css',
   'styles/cards.css',
   'styles/glass.css',
+  'styles/glass-cards.css',
   'styles/markdown.css',
   'src/boot.js',
   'src/main.js',

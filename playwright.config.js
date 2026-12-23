@@ -10,5 +10,7 @@ export default defineConfig({
   projects: [
     { name: 'desktop', use: { ...devices['Desktop Chrome'] } },
     { name: 'mobile', use: { ...devices['Pixel 7'] }, testIgnore: /\.desktop\.spec\.js$/ },
+    { name: 'tablet', use: { ...devices['Galaxy Tab S4'] }, testIgnore: /\.desktop\.spec\.js$/ },
+    { name: 'tablet-landscape', use: { ...devices['Galaxy Tab S4 landscape'] }, testIgnore: /\.desktop\.spec\.js$/ },
   ],
 });
