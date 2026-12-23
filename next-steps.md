@@ -33,3 +33,4 @@ flowchart LR
 - Turn the five web apps into installable PWAs by adding a manifest and service worker to each repo, then flip `pwa` to `true`.
 - Add screenshots to catalog entries for richer detail panels.
 - Optionally link the store from the main site at thomascherickal.github.io.
+- Check the launch splash runs smoothly on a low-end phone.

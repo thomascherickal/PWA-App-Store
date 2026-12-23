@@ -12,34 +12,39 @@ flowchart LR
 ```
 
 <!-- timings:start -->
-_Updated 2026-12-23: 320 tests in 1155 ms, within the 30-minute limit._
+_Updated 2026-12-23: 390 tests in 1731 ms, within the 30-minute limit._
 
 | Test file | Tests | Time | Flag |
 | --- | --- | --- | --- |
-| tests/perf/perf.test.js | 3 | 318 ms | ok |
-| tests/integration/app.test.js | 6 | 193 ms | ok |
-| tests/integration/main.test.js | 3 | 106 ms | ok |
-| tests/unit/ui-views.test.js | 8 | 73 ms | ok |
-| tests/unit/scripts-quality.test.js | 8 | 60 ms | ok |
-| tests/unit/themes.test.js | 5 | 56 ms | ok |
-| tests/unit/serve.test.js | 5 | 47 ms | ok |
-| tests/integration/controls.test.js | 4 | 31 ms | ok |
-| tests/unit/scripts-reports.test.js | 5 | 28 ms | ok |
-| tests/unit/scripts-feeds.test.js | 7 | 26 ms | ok |
-| tests/unit/ui-parts.test.js | 7 | 26 ms | ok |
-| tests/unit/sw-strategies.test.js | 3 | 21 ms | ok |
-| tests/security/security.test.js | 5 | 19 ms | ok |
-| tests/unit/contrast.test.js | 145 | 18 ms | ok |
-| tests/unit/schema.test.js | 21 | 18 ms | ok |
-| tests/unit/sw-install.test.js | 5 | 17 ms | ok |
-| tests/unit/search.test.js | 14 | 16 ms | ok |
+| tests/perf/perf.test.js | 3 | 636 ms | slow |
+| tests/integration/app.test.js | 6 | 231 ms | ok |
+| tests/integration/main.test.js | 4 | 187 ms | ok |
+| tests/unit/ui-views.test.js | 8 | 77 ms | ok |
+| tests/unit/serve.test.js | 5 | 60 ms | ok |
+| tests/unit/scripts-quality.test.js | 8 | 52 ms | ok |
+| tests/unit/splash.test.js | 8 | 48 ms | ok |
+| tests/unit/details.test.js | 8 | 44 ms | ok |
+| tests/unit/themes.test.js | 5 | 44 ms | ok |
+| tests/unit/sw-strategies.test.js | 3 | 34 ms | ok |
+| tests/unit/sw-install.test.js | 5 | 26 ms | ok |
+| tests/security/security.test.js | 5 | 24 ms | ok |
+| tests/integration/controls.test.js | 4 | 23 ms | ok |
+| tests/unit/scripts-reports.test.js | 5 | 23 ms | ok |
+| tests/unit/theme-chip.test.js | 2 | 22 ms | ok |
+| tests/unit/glass-contrast.test.js | 43 | 20 ms | ok |
+| tests/unit/contrast.test.js | 145 | 19 ms | ok |
+| tests/unit/markdown.test.js | 6 | 19 ms | ok |
+| tests/unit/scripts-feeds.test.js | 7 | 19 ms | ok |
+| tests/unit/search.test.js | 14 | 17 ms | ok |
+| tests/unit/ui-parts.test.js | 7 | 17 ms | ok |
 | tests/unit/scripts-catalog.test.js | 3 | 13 ms | ok |
-| tests/unit/scripts-cli.test.js | 6 | 11 ms | ok |
-| tests/unit/install-load.test.js | 17 | 10 ms | ok |
-| tests/unit/router-shortcuts.test.js | 5 | 9 ms | ok |
+| tests/unit/schema.test.js | 23 | 11 ms | ok |
+| tests/unit/router-shortcuts.test.js | 5 | 10 ms | ok |
+| tests/unit/scripts-cli.test.js | 6 | 10 ms | ok |
+| tests/unit/install-load.test.js | 17 | 9 ms | ok |
 | tests/unit/scripts-github.test.js | 7 | 9 ms | ok |
 | tests/unit/pwa-sw.test.js | 2 | 8 ms | ok |
 | tests/unit/scripts-manifest.test.js | 13 | 8 ms | ok |
-| tests/unit/storage-state.test.js | 8 | 8 ms | ok |
-| tests/smoke/shell.test.js | 5 | 6 ms | ok |
+| tests/unit/storage-state.test.js | 8 | 6 ms | ok |
+| tests/smoke/shell.test.js | 5 | 5 ms | ok |
 <!-- timings:end -->

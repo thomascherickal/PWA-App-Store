@@ -16,11 +16,9 @@ export function nextTheme(id) {
   return THEMES[(i + 1) % THEMES.length].id;
 }
 
-/** The saved look, else the system's light or dark preference. */
-export function initialTheme(saved, matchMedia = globalThis.matchMedia) {
-  if (isTheme(saved)) return saved;
-  return matchMedia?.('(prefers-color-scheme: dark)')?.matches ? 'dark' : 'light';
-}
+/** The look a visitor picked, else Dark, the store's default. */
+export const DEFAULT_THEME = 'dark';
+export const initialTheme = (saved) => (isTheme(saved) ? saved : DEFAULT_THEME);
 
 /** Applies a look to the page and keeps the browser's theme-color in step. */
 export function applyTheme(id, doc = globalThis.document) {

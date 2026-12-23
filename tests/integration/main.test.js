@@ -25,19 +25,34 @@ describe('start', () => {
     document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
     expect(window.location.hash).toBe('');
   });
-  it('opens favourites from the app shortcut and copes without matchMedia', async () => {
+  it('opens favourites from the app shortcut and defaults a new visitor to Dark', async () => {
     loadPage();
     window.localStorage.clear();
-    delete window.matchMedia;
-    const win = { document, navigator: window.navigator, location: { hash: '', search: '?favorites=1' }, addEventListener: () => {} };
+    const reduced = () => ({ matches: true });
+    const win = { document, navigator: window.navigator, location: { hash: '', search: '?favorites=1' }, addEventListener: () => {}, matchMedia: reduced };
     const app = await start(win, fakeFetch(table));
     expect(app.view().favOnly).toBe(true);
-    expect(app.theme()).toBe('light');
+    expect(app.theme()).toBe('dark');
+  });
+  it('shows the splash over the store, with the app count, then settles on the saved look', async () => {
+    vi.useFakeTimers();
+    loadPage();
+    window.localStorage.setItem('pwa-store:theme', '"techno"');
+    delete window.matchMedia;
+    const app = await start(window, fakeFetch(table));
+    expect(document.querySelector('.splash__tagline').textContent).toBe('3 apps by Thomas Cherickal');
+    expect(document.documentElement.dataset.theme).toBe('light');
+    vi.runAllTimers();
+    expect(document.querySelector('.splash')).toBeNull();
+    expect(document.documentElement.dataset.theme).toBe('techno');
+    expect(app.theme()).toBe('techno');
+    vi.useRealTimers();
   });
   it('uses the real window and fetch by default', async () => {
     loadPage();
     globalThis.fetch = fakeFetch(table);
     window.localStorage.clear();
+    window.matchMedia = () => ({ matches: true });
     expect((await start()).view().query).toBe('');
     delete globalThis.fetch;
   });
