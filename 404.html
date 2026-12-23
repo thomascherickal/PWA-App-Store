@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>PWA App Store · Thomas Cherickal</title>
+    <base href="/PWA-App-Store/" />
+    <meta name="description" content="Every progressive web app by Thomas Cherickal in one place. Search, open and install each app on any device." />
+    <meta name="theme-color" content="#f5f6f8" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="PWA App Store · Thomas Cherickal" />
+    <meta property="og:description" content="Every progressive web app by Thomas Cherickal in one place. Search, open and install each app." />
+    <meta property="og:url" content="https://thomascherickal.github.io/PWA-App-Store/" />
+    <meta property="og:image" content="https://thomascherickal.github.io/PWA-App-Store/icons/icon-512.png" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="canonical" href="https://thomascherickal.github.io/PWA-App-Store/" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icons/icon-192.png" />
+    <link rel="alternate" type="application/feed+json" title="New apps (JSON Feed)" href="feed.json" />
+    <link rel="alternate" type="application/rss+xml" title="New apps (RSS)" href="rss.xml" />
+    <link rel="stylesheet" href="styles/tokens.css" />
+    <link rel="stylesheet" href="styles/themes.css" />
+    <link rel="stylesheet" href="styles/base.css" />
+    <link rel="stylesheet" href="styles/components.css" />
+    <script type="module" src="src/boot.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#grid">Skip to apps</a>
+    <header class="topbar">
+      <div class="brand">
+        <img src="icons/icon.svg" alt="" width="36" height="36" />
+        <div>
+          <h1>PWA App Store</h1>
+          <p class="muted small"><span id="app-total">0</span> apps by Thomas Cherickal</p>
+        </div>
+      </div>
+      <div class="topbar__actions">
+        <button id="install-store" class="btn btn--primary" type="button" hidden>Install the store</button>
+        <div id="theme-slot"></div>
+      </div>
+    </header>
+    <main id="main">
+      <div id="toolbar"></div>
+      <div id="chips"></div>
+      <div id="recent"></div>
+      <div id="count"></div>
+      <div id="grid" tabindex="-1"><p class="muted">Loading apps…</p></div>
+      <noscript><p>The store needs JavaScript to list the apps.</p></noscript>
+    </main>
+    <div id="detail" hidden></div>
+    <footer class="footer muted small">
+      <p>Each app lives in its own GitHub repository. Press <kbd>?</kbd> for keyboard shortcuts.</p>
+      <p>
+        © Thomas Cherickal · MIT License · <a href="https://github.com/thomascherickal/PWA-App-Store" rel="noopener">Source</a> · <a href="feed.json">Feed</a>
+      </p>
+    </footer>
+  </body>
+</html>

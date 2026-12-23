@@ -1,0 +1,29 @@
+name: Discover new PWAs
+
+on:
+  schedule:
+    - cron: '0 3 * * 1' # Mondays
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/discover.mjs --write
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: node scripts/build-feeds.mjs
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: discover/new-pwas
+          title: 'Add newly discovered PWAs'
+          commit-message: 'Add newly discovered PWAs to the catalog'
+          body: 'The weekly discovery found new installable PWAs in your repositories. Review the entries in data/apps.json, then merge to publish them. Nothing was removed.'

@@ -1,0 +1,50 @@
+/* The six looks, ported from Uriel. Light and Dark here; every pair is contrast-checked by tests/unit/contrast.test.js. */
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+  --bg-canvas: #f5f6f8;
+  --bg-surface: #ffffff;
+  --bg-elevated: #eceff4;
+  --bg-subtle: #dfe4ec;
+  --border-hairline: rgba(17, 24, 39, 0.16);
+  --border-control: #7a8494;
+  --border-strong: rgba(138, 74, 10, 0.72);
+  --ink-primary: #111827;
+  --ink-secondary: #374151;
+  --ink-muted: #4b5565;
+  --accent-brass: #8a4a0a;
+  --accent-brass-soft: rgba(138, 74, 10, 0.14);
+  --accent-cobalt: #1e40af;
+  --accent-cobalt-soft: rgba(30, 64, 175, 0.14);
+  --accent-emerald: #046049;
+  --accent-emerald-soft: rgba(4, 96, 73, 0.14);
+  --accent-crimson: #a31528;
+  --accent-crimson-soft: rgba(163, 21, 40, 0.14);
+  --btn-primary-ink: #ffffff;
+  --btn-cobalt-ink: #ffffff;
+  --shadow-card: 0 8px 24px rgba(17, 24, 39, 0.1);
+}
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg-canvas: #171c26;
+  --bg-surface: #1e2431;
+  --bg-elevated: #262d3d;
+  --bg-subtle: #2e3748;
+  --border-hairline: rgba(232, 236, 242, 0.16);
+  --border-control: #7d8aa0;
+  --border-strong: rgba(224, 172, 106, 0.62);
+  --ink-primary: #e8ecf2;
+  --ink-secondary: #b4bece;
+  --ink-muted: #9aa6ba;
+  --accent-brass: #e0ac6a;
+  --accent-brass-soft: rgba(224, 172, 106, 0.14);
+  --accent-cobalt: #82b6f6;
+  --accent-cobalt-soft: rgba(130, 182, 246, 0.14);
+  --accent-emerald: #5ed3bd;
+  --accent-emerald-soft: rgba(94, 211, 189, 0.14);
+  --accent-crimson: #f58d9c;
+  --accent-crimson-soft: rgba(245, 141, 156, 0.14);
+  --btn-primary-ink: #151a23;
+  --btn-cobalt-ink: #151a23;
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.28);
+}
