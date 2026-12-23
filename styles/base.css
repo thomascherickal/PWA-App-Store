@@ -99,6 +99,14 @@ kbd {
   gap: 8px;
   align-items: center;
 }
+.theme-controls {
+  flex-shrink: 0;
+}
+.theme-controls .btn--icon {
+  flex-shrink: 0;
+  min-width: 44px;
+  min-height: 44px;
+}
 main {
   padding: 20px clamp(16px, 4vw, 48px) 48px;
   max-width: 1280px;

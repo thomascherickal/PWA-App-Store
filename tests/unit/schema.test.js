@@ -34,6 +34,8 @@ describe('validateApp', () => {
     [{ pwa: 'yes' }, 'pwa must be true or false'],
     [{ tags: 'a,b' }, 'tags must be a list of text'],
     [{ tags: [1] }, 'tags must be a list of text'],
+    [{ summary: '' }, 'summary must be text'],
+    [{ summary: 5 }, 'summary must be text'],
     [{ updated: '23/12/2026' }, 'updated must be YYYY-MM-DD'],
     [{ added: '' }, 'added must be YYYY-MM-DD'],
   ])('rejects %o', (patch, message) => {

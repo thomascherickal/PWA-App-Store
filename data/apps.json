@@ -14,7 +14,8 @@
       "tags": ["assistant", "habits", "focus", "offline", "encrypted"],
       "pwa": true,
       "updated": "2026-12-23",
-      "added": "2026-12-23"
+      "added": "2026-12-23",
+      "summary": "Uriel is a free, open-source personal assistant for deadlines, habits, focus sessions and weekly reviews. It signs you in with a local email and PIN, keeps an encrypted vault on your device, offers six colour themes, and connects to AI providers only when you add your own API key."
     },
     {
       "slug": "custom-newsletter-creator",
@@ -28,7 +29,8 @@
       "tags": ["newsletter", "writing", "kit", "offline"],
       "pwa": true,
       "updated": "2026-12-22",
-      "added": "2026-12-23"
+      "added": "2026-12-23",
+      "summary": "Build a newsletter on any topic in six stages: choose topics and a theme, edit sections, set the layout and reader list, add a sponsor, check a live preview, then ship to Kit or your chosen tool. Six app themes, a 100-point issue score, and work encrypted on your device."
     },
     {
       "slug": "budget-tracker",
@@ -42,7 +44,8 @@
       "tags": ["budget", "finance", "analytics", "offline"],
       "pwa": true,
       "updated": "2026-11-20",
-      "added": "2026-12-23"
+      "added": "2026-12-23",
+      "summary": "Sovereign Budget is a secure monthly budget tracker with a dark glassmorphic design. Log income, recurring costs, one-time expenses and savings targets, then explore weekly, monthly and annual reports with charts and insights. Data stays in your browser, backs up to a JSON file, and works offline once installed."
     },
     {
       "slug": "ats-resume-builder-pro",
@@ -56,7 +59,8 @@
       "pwa": true,
       "updated": "2026-11-23",
       "added": "2026-12-23",
-      "icon": "https://thomascherickal.github.io/ats-resume-builder-pro/icons/icon-192.png"
+      "icon": "https://thomascherickal.github.io/ats-resume-builder-pro/icons/icon-192.png",
+      "summary": "Build resumes that applicant tracking systems can read. Choose Internship, Fresher, Professional or Executive, and get a live ATS score with grades, category bars and prioritised suggestions as you type. See a clean preview, add GitHub and LinkedIn links, and export a print-ready PDF. Installable and works offline once loaded."
     },
     {
       "slug": "linkedin-profile-score",
@@ -70,7 +74,8 @@
       "pwa": true,
       "updated": "2026-11-20",
       "added": "2026-12-23",
-      "icon": "https://thomascherickal.github.io/LinkedIn-Profile-Score-App/icons/icon-192.png"
+      "icon": "https://thomascherickal.github.io/LinkedIn-Profile-Score-App/icons/icon-192.png",
+      "summary": "Score and sharpen your LinkedIn profile with a rule-based expert system covering 80 career tracks. Import your LinkedIn PDF, see an Authority Index, find missing keywords and generic filler, improve your headline and bio, and polish posts. Everything runs in your browser, with no server, and the app opens offline."
     },
     {
       "slug": "tech-jobs-roadmap",
@@ -84,7 +89,8 @@
       "pwa": true,
       "updated": "2026-11-20",
       "added": "2026-12-23",
-      "icon": "https://thomascherickal.github.io/Tech-Jobs-RoadMap-App/icons/icon-192.png"
+      "icon": "https://thomascherickal.github.io/Tech-Jobs-RoadMap-App/icons/icon-192.png",
+      "summary": "Generate a personalised 12-month roadmap into an AI role. Pick your current role from seven and a target from six, including MLOps, AI Safety and Research, then set your years of experience. A live difficulty gauge guides you, each month lists free references, and you can export the plan as a PDF."
     },
     {
       "slug": "ai-tool-finder",
@@ -98,7 +104,8 @@
       "pwa": true,
       "updated": "2026-11-20",
       "added": "2026-12-23",
-      "icon": "https://thomascherickal.github.io/Top-10-AI-Tools-Finder-App/icons/icon-192.png"
+      "icon": "https://thomascherickal.github.io/Top-10-AI-Tools-Finder-App/icons/icon-192.png",
+      "summary": "Search a catalogue of 1,000 AI tools, including 80 language models, across colour-coded categories. Set your monthly budget, latency needs, team size and categories, add keywords, and get a ranked Top 10 with percentage match scores. Open any tool for details and reviews. It runs in your browser and works offline."
     },
     {
       "slug": "inbound-signal-scorer",
@@ -112,7 +119,8 @@
       "pwa": true,
       "updated": "2026-11-21",
       "added": "2026-12-23",
-      "icon": "https://thomascherickal.github.io/inbound-signal-scorer/icons/icon-192.png"
+      "icon": "https://thomascherickal.github.io/inbound-signal-scorer/icons/icon-192.png",
+      "summary": "Score how ready your professional presence is for inbound recruiter interest. Choose a Fresher, Professional or Management profile, rate yourself on eight pillars with sliders and checks, and get a score out of 100 with a grade and benchmarks. It also builds a content roadmap and exports PDF reports."
     },
     {
       "slug": "rust-ai-learning-path",
@@ -126,7 +134,8 @@
       "tags": ["rust", "ai", "go", "course", "offline"],
       "pwa": true,
       "updated": "2026-12-23",
-      "added": "2026-12-23"
+      "added": "2026-12-23",
+      "summary": "A 150-day learning platform covering Rust, Python, PyTorch, LLM engineering, AI agents, Go and MLOps across 12 phases and 57 projects. Follow a daily syllabus, track progress and streaks, keep notes, and set your own start date. Includes a resource library, and works offline once installed."
     }
   ]
 }

@@ -37,7 +37,7 @@ export function createApp(env) {
   function showRoute(route) {
     const app = route.view === 'app' && apps.find((a) => a.slug === route.slug);
     slots.detail.hidden = !app;
-    mount(slots.detail, app ? [h('div', { class: 'backdrop', onclick: ctx.onClose }), appDetail(app, ctx)] : []);
+    mount(slots.detail, app ? [h('div', { class: 'backdrop', onclick: ctx.onClose }), appDetail(app, { ...ctx, theme, setTheme })] : []);
     if (app) slots.detail.querySelector('.detail').focus();
   }
 

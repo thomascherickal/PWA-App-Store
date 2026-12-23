@@ -1,0 +1,77 @@
+/* Rendered Markdown (long app descriptions) and card summaries, themed only through CSS variables. */
+.app-card__summary {
+  margin: 0;
+  color: var(--ink-secondary);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+.app-card__more {
+  align-self: center;
+  color: var(--accent-cobalt);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.detail__long {
+  border-top: 1px solid var(--border-hairline);
+  padding-top: 12px;
+}
+.md {
+  color: var(--ink-secondary);
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.md p,
+.md ul,
+.md ol {
+  margin: 0 0 12px;
+}
+.md-h {
+  margin: 20px 0 8px;
+  color: var(--ink-primary);
+  line-height: 1.25;
+}
+h3.md-h {
+  font-size: 1.15rem;
+  padding-bottom: 4px;
+  border-bottom: 2px solid var(--accent-brass-soft);
+}
+h4.md-h {
+  font-size: 1.02rem;
+  color: var(--accent-brass);
+}
+h5.md-h {
+  font-size: 0.95rem;
+  color: var(--ink-secondary);
+}
+.md ul,
+.md ol {
+  padding-left: 24px;
+}
+.md li {
+  margin: 4px 0;
+}
+.md li::marker {
+  color: var(--accent-brass);
+  font-weight: 700;
+}
+.md strong {
+  color: var(--ink-primary);
+}
+.md code {
+  padding: 1px 6px;
+  border-radius: 6px;
+  border: 1px solid var(--border-hairline);
+  background: var(--bg-elevated);
+  color: var(--ink-primary);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em;
+}
+.md a {
+  color: var(--accent-cobalt);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.md a:hover {
+  background: var(--accent-cobalt-soft);
+}

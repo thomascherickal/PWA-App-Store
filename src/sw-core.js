@@ -1,42 +1,8 @@
 /** Offline support for the store: the shell is cached, the catalog is fetched fresh when online. */
-export const VERSION = 'pwa-store-v1';
-export const SHELL = [
-  './',
-  'index.html',
-  'manifest.webmanifest',
-  'styles/tokens.css',
-  'styles/themes.css',
-  'styles/base.css',
-  'styles/components.css',
-  'src/boot.js',
-  'src/main.js',
-  'src/app.js',
-  'src/dom.js',
-  'src/search.js',
-  'src/state.js',
-  'src/storage.js',
-  'src/themes.js',
-  'src/router.js',
-  'src/shortcuts.js',
-  'src/pwa.js',
-  'src/install-steps.js',
-  'src/data/load.js',
-  'src/data/schema.js',
-  'src/ui/badges.js',
-  'src/ui/card.js',
-  'src/ui/detail.js',
-  'src/ui/grid.js',
-  'src/ui/help.js',
-  'src/ui/icon.js',
-  'src/ui/theme-picker.js',
-  'src/ui/toolbar.js',
-  'icons/icon.svg',
-  'icons/icon-192.png',
-  'icons/icon-512.png',
-  'data/apps.json',
-  'data/health.json',
-];
+import { SHELL } from './sw-shell.js';
 
+export const VERSION = 'pwa-store-v3';
+export { SHELL };
 /** Fresh from the network, falling back to the cache when offline. */
 export async function networkFirst(request, caches, fetcher) {
   const cache = await caches.open(VERSION);

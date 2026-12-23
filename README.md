@@ -139,3 +139,7 @@ The store uses no AI. If an AI feature is ever added, it must connect only with 
 ## License
 
 MIT © Thomas Cherickal.
+
+## App descriptions and looks
+
+Cards show a short summary with a **Read more** link to a longer write-up rendered from Markdown. The six looks (Light, Dark, Playful, Professional, Artistic, Techno) can be switched from the header on the main page and from a swatch row inside every app's details panel.
