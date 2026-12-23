@@ -63,6 +63,6 @@ describe('the repository itself', () => {
   it('has enough coloured diagrams in its docs', async () => {
     const log = vi.fn();
     expect(await checkMermaid([], { log })).toBe(0);
-    expect(await readFile(join(process.cwd(), 'readme.md'), 'utf8')).toContain('Quick start');
+    expect(await readFile(join(process.cwd(), 'README.md'), 'utf8')).toContain('Quick start');
   });
 });
