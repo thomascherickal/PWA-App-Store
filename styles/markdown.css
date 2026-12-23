@@ -1,17 +1,4 @@
-/* Rendered Markdown (long app descriptions) and card summaries, themed only through CSS variables. */
-.app-card__summary {
-  margin: 0;
-  color: var(--ink-secondary);
-  font-size: 0.92rem;
-  line-height: 1.5;
-}
-.app-card__more {
-  align-self: center;
-  color: var(--accent-cobalt);
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
+/* Rendered Markdown (long app descriptions) themed only through CSS variables. */
 .detail__long {
   border-top: 1px solid var(--border-hairline);
   padding-top: 12px;

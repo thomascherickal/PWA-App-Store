@@ -1,0 +1,58 @@
+/* Subtle gradients on the page and frosted glass on every card, in all six looks.
+   The glass keeps --glass-alpha of the solid surface, so text stays readable;
+   tests/unit/glass-contrast.test.js checks every look against the worst blend. */
+:root {
+  --glass-alpha: 0.8;
+  --glass-blur: 18px;
+  --glass-sheen: 0.1;
+  --glass-tint: 50%;
+}
+/* On dark looks a bright sheen would wash out light text, so it stays faint. */
+[data-theme='dark'],
+[data-theme='artistic'],
+[data-theme='techno'] {
+  --glass-sheen: 0.03;
+}
+body {
+  background:
+    radial-gradient(60vmax 50vmax at 8% -10%, var(--accent-cobalt-soft), transparent 70%),
+    radial-gradient(55vmax 45vmax at 105% 15%, var(--accent-brass-soft), transparent 70%),
+    radial-gradient(50vmax 40vmax at 40% 110%, var(--accent-emerald-soft), transparent 70%), var(--bg-canvas);
+  background-attachment: fixed;
+}
+.card,
+.topbar,
+.recent__item {
+  background-color: color-mix(in srgb, var(--bg-surface) calc(var(--glass-alpha) * 100%), transparent);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(150%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(150%);
+  box-shadow:
+    var(--shadow-card),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+.topbar {
+  box-shadow: 0 1px 0 var(--border-hairline);
+}
+.app-card {
+  background-image:
+    linear-gradient(160deg, rgba(255, 255, 255, var(--glass-sheen)), transparent 45%),
+    radial-gradient(120% 70% at 100% 0%, color-mix(in srgb, var(--accent-brass-soft) var(--glass-tint), transparent), transparent 60%),
+    radial-gradient(90% 60% at 0% 100%, color-mix(in srgb, var(--accent-cobalt-soft) var(--glass-tint), transparent), transparent 65%);
+}
+/* Where blur is missing, or the person asks for less transparency, fall back to the solid surface. */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .card,
+  .topbar,
+  .recent__item {
+    background-color: var(--bg-surface);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .card,
+  .topbar,
+  .recent__item {
+    background-color: var(--bg-surface);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}

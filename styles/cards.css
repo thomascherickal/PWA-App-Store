@@ -1,0 +1,107 @@
+/* The app grid: two square cards per row, one per row on phones. Themed only through CSS variables. */
+.grid {
+  display: grid;
+  gap: clamp(16px, 2.4vw, 28px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+@media (max-width: 680px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.app-card {
+  container-type: inline-size;
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(8px, 2.6cqi, 16px);
+  padding: clamp(18px, 6cqi, 40px);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+.app-card::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  background: linear-gradient(90deg, var(--accent-brass), var(--accent-cobalt));
+  opacity: 0.85;
+  z-index: -1;
+}
+.app-card:hover,
+.app-card:focus-within {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+  box-shadow:
+    var(--shadow-card),
+    0 0 0 1px var(--border-strong);
+}
+.app-card__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.app-card .app-icon {
+  width: clamp(56px, 17cqi, 96px);
+  height: clamp(56px, 17cqi, 96px);
+  border-radius: 24%;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+.app-card__name {
+  margin: 0;
+  font-size: clamp(1.15rem, 5cqi, 1.75rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.app-card__name a {
+  color: var(--ink-primary);
+  text-decoration: none;
+}
+.app-card__name a:hover {
+  text-decoration: underline;
+}
+.app-card__tagline {
+  margin: 0;
+  color: var(--accent-brass);
+  font-weight: 600;
+  font-size: clamp(0.88rem, 3cqi, 1.05rem);
+}
+/* The summary takes the room left over and fades out if a small square cannot hold it all; "Read more" has the rest. */
+.app-card__summary {
+  flex: 1 1 0;
+  min-height: 0;
+  margin: 0;
+  overflow: hidden;
+  color: var(--ink-secondary);
+  font-size: clamp(0.88rem, 3cqi, 1.04rem);
+  line-height: 1.6;
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 2.2em), transparent);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 2.2em), transparent);
+}
+.app-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.app-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding-top: clamp(8px, 2.6cqi, 14px);
+  border-top: 1px solid var(--border-hairline);
+}
+.app-card__more {
+  margin-left: auto;
+  color: var(--accent-cobalt);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
