@@ -26,6 +26,7 @@ export function appCard(app, ctx) {
     h('div', { class: 'app-card__head' }, appIcon(app), favoriteButton(app, ctx.state.isFavorite(app.slug), ctx.state.toggleFavorite)),
     h('h3', { class: 'app-card__name' }, h('a', { href: appHref(app.slug), text: app.name })),
     h('p', { class: 'app-card__tagline', text: app.tagline }),
+    h('p', { class: 'app-card__summary', text: app.summary ?? app.description }),
     h(
       'div',
       { class: 'app-card__meta' },
@@ -39,6 +40,7 @@ export function appCard(app, ctx) {
       { class: 'app-card__actions' },
       external(app.url, 'Open', { class: 'btn btn--primary', onclick: () => ctx.state.markOpened(app.slug) }),
       h('a', { class: 'btn', href: appHref(app.slug), text: app.pwa ? 'Install' : 'Details' }),
+      h('a', { class: 'app-card__more', href: appHref(app.slug), 'aria-label': `Read more about ${app.name}`, text: 'Read more' }),
     ),
   );
 }

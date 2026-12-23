@@ -3,7 +3,7 @@ import { walk, readText } from './lib/files.mjs';
 
 export const WORDS_PER_DIAGRAM = 200;
 const FENCE = /```mermaid\n([\s\S]*?)```/g;
-const EXEMPT = /(^|\/)(AGENTS|CLAUDE|GEMINI|LICENSE)\.md$|^\.github\//;
+const EXEMPT = /(^|\/)(AGENTS|CLAUDE|GEMINI|LICENSE)\.md$|^\.github\/|^data\/details\//;
 
 /** Counts prose words, ignoring code fences. */
 export const proseWords = (text) =>

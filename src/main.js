@@ -30,6 +30,7 @@ export async function start(win = globalThis.window, fetcher = globalThis.fetch)
     win,
     owner: 'thomascherickal',
     today: new Date(),
+    fetcher,
     nav: win.navigator,
     platform: detectPlatform(win.navigator.userAgent, win.navigator.maxTouchPoints),
     theme: initialTheme(state.theme(), win.matchMedia?.bind(win)),

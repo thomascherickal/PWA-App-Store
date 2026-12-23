@@ -12,6 +12,8 @@ export const uiCtx = (overrides = {}) => ({
   owner: 'thomascherickal',
   nav: { share: vi.fn(async () => {}), clipboard: { writeText: vi.fn(async () => {}) } },
   onClose: vi.fn(),
+  theme: 'light',
+  setTheme: vi.fn(),
   ...overrides,
 });
 

@@ -107,3 +107,53 @@
 [data-theme='techno'] body {
   font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 }
+/* Swatches for the compact look switcher: fixed previews of each look, so they do not follow the active one. */
+.theme-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.theme-chip__dot {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid var(--border-control);
+  background: linear-gradient(135deg, var(--swatch-bg) 50%, var(--swatch-accent) 50%);
+  cursor: pointer;
+}
+.theme-chip__dot[aria-pressed='true'] {
+  border-color: var(--ink-primary);
+  box-shadow:
+    0 0 0 2px var(--bg-surface),
+    0 0 0 4px var(--accent-brass);
+}
+.theme-chip__dot:focus-visible {
+  outline: 2px solid var(--accent-brass);
+  outline-offset: 3px;
+}
+.theme-chip__dot[data-look='light'] {
+  --swatch-bg: #f5f6f8;
+  --swatch-accent: #8a4a0a;
+}
+.theme-chip__dot[data-look='dark'] {
+  --swatch-bg: #171c26;
+  --swatch-accent: #e0ac6a;
+}
+.theme-chip__dot[data-look='playful'] {
+  --swatch-bg: #fff1f7;
+  --swatch-accent: #a3124f;
+}
+.theme-chip__dot[data-look='professional'] {
+  --swatch-bg: #f4f6fa;
+  --swatch-accent: #1e40af;
+}
+.theme-chip__dot[data-look='artistic'] {
+  --swatch-bg: #1d1226;
+  --swatch-accent: #fbbf24;
+}
+.theme-chip__dot[data-look='techno'] {
+  --swatch-bg: #030504;
+  --swatch-accent: #39ff88;
+}

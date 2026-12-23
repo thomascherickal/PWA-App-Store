@@ -13,6 +13,8 @@ export function isHttpsUrl(value) {
   }
 }
 
+const optionalErrors = (app, at) => ('summary' in app && (typeof app.summary !== 'string' || !app.summary.trim()) ? [`${at}.summary must be text`] : []);
+
 /** Returns a list of problems with one app entry; an empty list means it is valid. */
 export function validateApp(app, index = 0) {
   const at = `apps[${index}]`;
@@ -30,6 +32,7 @@ export function validateApp(app, index = 0) {
   if ('tags' in app && !(Array.isArray(app.tags) && app.tags.every((t) => typeof t === 'string'))) {
     errors.push(`${at}.tags must be a list of text`);
   }
+  errors.push(...optionalErrors(app, at));
   for (const key of ['updated', 'added']) {
     if (!DATE.test(app[key])) errors.push(`${at}.${key} must be YYYY-MM-DD`);
   }

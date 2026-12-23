@@ -42,3 +42,20 @@ An app shows as an installable PWA when its repo has:
 
 - a `<link rel="manifest">` in `index.html` with a name, icons (192 and 512 px) and `display: standalone`;
 - a service worker registered with `navigator.serviceWorker.register(...)`.
+
+## Short and long descriptions
+
+Each app has a one-line `tagline`, a roughly 50-word `summary` shown on its card, and a roughly 300-word write-up at `data/details/<slug>.md` that opens from **Read more**. The write-up uses headings, bullets, numbered steps, bold, italic, code and links. Raw HTML and non-web links are shown as plain text. Add the new file to `src/sw-shell.js` so it works offline.
+
+```mermaid
+flowchart LR
+  A[apps.json entry] --> B[summary on the card]
+  A --> C[data/details/slug.md]
+  C --> D[Read more panel]
+  C --> E[sw-shell.js cache list]
+  style A fill:#1f4e5f,color:#ffffff
+  style B fill:#3b3b58,color:#ffffff
+  style C fill:#3b3b58,color:#ffffff
+  style D fill:#7a4e00,color:#ffffff
+  style E fill:#7a4e00,color:#ffffff
+```

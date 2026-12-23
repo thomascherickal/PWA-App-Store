@@ -53,7 +53,9 @@ describe('installWorker', () => {
   });
   it('precaches every app module', async () => {
     const files = async (dir) => (await readdir(new URL(`../../${dir}/`, import.meta.url))).filter((f) => f.endsWith('.js')).map((f) => `${dir}/${f}`);
-    const modules = [...(await files('src')), ...(await files('src/ui')), ...(await files('src/data'))].filter((f) => f !== 'src/sw-core.js');
+    const modules = [...(await files('src')), ...(await files('src/ui')), ...(await files('src/data')), ...(await files('src/markdown'))].filter(
+      (f) => !['src/sw-core.js', 'src/sw-shell.js'].includes(f),
+    );
     for (const m of modules) expect(SHELL).toContain(m);
   });
 });
