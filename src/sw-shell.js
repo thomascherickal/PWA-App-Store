@@ -18,6 +18,8 @@ export const SHELL = [
   'styles/themes.css',
   'styles/base.css',
   'styles/components.css',
+  'styles/cards.css',
+  'styles/glass.css',
   'styles/markdown.css',
   'src/boot.js',
   'src/main.js',

@@ -143,3 +143,5 @@ MIT © Thomas Cherickal.
 ## App descriptions and looks
 
 Cards show a short summary with a **Read more** link to a longer write-up rendered from Markdown. The six looks (Light, Dark, Playful, Professional, Artistic, Techno) can be switched from the header on the main page and from a swatch row inside every app's details panel.
+
+Apps sit two to a row on perfectly square cards (one per row on phones, still square). Cards and the header are frosted glass over a soft gradient page; `styles/glass.css` keeps 80% of the solid surface so text stays at 4.5:1 or better in every look, and `tests/unit/glass-contrast.test.js` checks that. On a small square the summary fades out at the bottom, and **Read more** has the full text.
