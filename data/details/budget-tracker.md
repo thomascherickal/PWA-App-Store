@@ -29,3 +29,7 @@ Your entries are saved in your browser's private local storage and are never upl
 ## Install it
 
 In Chrome or Edge, click the install icon in the address bar. On Android, use Chrome's **Install app**. On iPhone or iPad, open it in Safari and choose **Share**, then **Add to Home Screen**. Source: [GitHub](https://github.com/thomascherickal/Budget-Tracker).
+
+## License
+
+Free and open source under the [MIT License](https://github.com/thomascherickal/Budget-Tracker/blob/HEAD/LICENSE).
