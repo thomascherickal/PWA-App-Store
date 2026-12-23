@@ -13,11 +13,12 @@ describe('themes', () => {
     expect(nextTheme('techno')).toBe('light');
     expect(nextTheme('unknown')).toBe('light');
   });
-  it('prefers the saved look, then the system scheme', () => {
-    expect(initialTheme('artistic', () => ({ matches: true }))).toBe('artistic');
-    expect(initialTheme(null, () => ({ matches: true }))).toBe('dark');
-    expect(initialTheme('nope', () => ({ matches: false }))).toBe('light');
-    expect(initialTheme(null, undefined)).toBe('light');
+  it('prefers the saved look, else Dark whatever the system scheme', () => {
+    expect(initialTheme('artistic')).toBe('artistic');
+    expect(initialTheme('light')).toBe('light');
+    expect(initialTheme(null)).toBe('dark');
+    expect(initialTheme('nope')).toBe('dark');
+    expect(initialTheme(undefined)).toBe('dark');
   });
   it('applies a look and updates theme-color', () => {
     document.head.innerHTML = '<meta name="theme-color" content="#000">';
