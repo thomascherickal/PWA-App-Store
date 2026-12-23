@@ -24,7 +24,7 @@ flowchart LR
 6. Review for faster code and dead code.
 7. Update `system-profile.md` if build or test resource use changed.
 8. `npm run metrics` to refresh `metrics.md`.
-9. Update `readme.md` and this file.
+9. Update `README.md` and this file.
 10. Commit and push.
 
 ## Open follow-ups

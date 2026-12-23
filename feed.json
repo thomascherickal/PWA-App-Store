@@ -96,6 +96,22 @@
       ]
     },
     {
+      "id": "rust-ai-learning-path",
+      "url": "https://thomascherickal.github.io/Rust-AI-Learning-Path/rust-ai-learning/",
+      "title": "Rust AI Learning Path",
+      "summary": "A 150-day path through Rust, AI and Go engineering.",
+      "content_text": "A 150-day learning platform for Rust, Python, PyTorch, LLM engineering, AI agents, Go and MLOps, with a daily syllabus, progress tracking and capstone projects. Works offline once installed.",
+      "date_published": "2026-12-23T00:00:00Z",
+      "tags": [
+        "Learning",
+        "rust",
+        "ai",
+        "go",
+        "course",
+        "offline"
+      ]
+    },
+    {
       "id": "budget-tracker",
       "url": "https://thomascherickal.github.io/Budget-Tracker/",
       "title": "Sovereign Budget",

@@ -12,3 +12,4 @@
 - [AI Role Roadmap Generator](https://thomascherickal.github.io/Tech-Jobs-RoadMap-App/): A 12-month upskilling roadmap into AI roles. (installable PWA, Career)
 - [AI Tool Finder 2026](https://thomascherickal.github.io/Top-10-AI-Tools-Finder-App/): Find the top 10 AI tools for your job. (installable PWA, AI Tools)
 - [Inbound Readiness Scorer](https://thomascherickal.github.io/inbound-signal-scorer/): Score how ready your profile is for inbound offers. (installable PWA, Career)
+- [Rust AI Learning Path](https://thomascherickal.github.io/Rust-AI-Learning-Path/rust-ai-learning/): A 150-day path through Rust, AI and Go engineering. (installable PWA, Learning)

@@ -1,0 +1,141 @@
+# PWA App Store
+
+Every progressive web app by Thomas Cherickal in one place, at **https://thomascherickal.github.io/PWA-App-Store/**. Search the catalog, open any app, and get install steps for your browser. Each app stays in its own GitHub repository; the store only links to it.
+
+**[Open the store](https://thomascherickal.github.io/PWA-App-Store/)** · [Install it](#install-the-store) · [Add an app](docs/adding-an-app.md)
+
+![The store in the Dark look on desktop](docs/screenshots/desktop-dark.png)
+
+## The apps
+
+| | App | What it does | Category | Source |
+|---|---|---|---|---|
+| <img src="https://thomascherickal.github.io/uriel/icons/icon-192.png" width="40" height="40" alt=""> | [Uriel](https://thomascherickal.github.io/uriel/) | Local-first personal assistant for deadlines, habits and focus. | Productivity | [repo](https://github.com/thomascherickal/uriel) |
+| <img src="https://thomascherickal.github.io/custom-newsletter-creator/icons/icon-192.png" width="40" height="40" alt=""> | [Custom Newsletter Creator](https://thomascherickal.github.io/custom-newsletter-creator/) | Build a newsletter on any topic in six stages. | Content | [repo](https://github.com/thomascherickal/custom-newsletter-creator) |
+| <img src="https://thomascherickal.github.io/Budget-Tracker/icons/icon-192.png" width="40" height="40" alt=""> | [Sovereign Budget](https://thomascherickal.github.io/Budget-Tracker/) | Secure, cache-first monthly budget tracker. | Finance | [repo](https://github.com/thomascherickal/Budget-Tracker) |
+| <img src="https://thomascherickal.github.io/ats-resume-builder-pro/icons/icon-192.png" width="40" height="40" alt=""> | [ATS Resume Builder Pro](https://thomascherickal.github.io/ats-resume-builder-pro/) | ATS-optimised resumes with live scoring. | Career | [repo](https://github.com/thomascherickal/ats-resume-builder-pro) |
+| <img src="https://thomascherickal.github.io/LinkedIn-Profile-Score-App/icons/icon-192.png" width="40" height="40" alt=""> | [LinkedIn Authority & Identity Suite](https://thomascherickal.github.io/LinkedIn-Profile-Score-App/) | Score and sharpen your LinkedIn profile. | Career | [repo](https://github.com/thomascherickal/LinkedIn-Profile-Score-App) |
+| <img src="https://thomascherickal.github.io/Tech-Jobs-RoadMap-App/icons/icon-192.png" width="40" height="40" alt=""> | [AI Role Roadmap Generator](https://thomascherickal.github.io/Tech-Jobs-RoadMap-App/) | A 12-month upskilling roadmap into AI roles. | Career | [repo](https://github.com/thomascherickal/Tech-Jobs-RoadMap-App) |
+| <img src="https://thomascherickal.github.io/Top-10-AI-Tools-Finder-App/icons/icon-192.png" width="40" height="40" alt=""> | [AI Tool Finder 2026](https://thomascherickal.github.io/Top-10-AI-Tools-Finder-App/) | Find the top 10 AI tools for your job. | AI Tools | [repo](https://github.com/thomascherickal/Top-10-AI-Tools-Finder-App) |
+| <img src="https://thomascherickal.github.io/inbound-signal-scorer/icons/icon-192.png" width="40" height="40" alt=""> | [Inbound Readiness Scorer](https://thomascherickal.github.io/inbound-signal-scorer/) | Score how ready your profile is for inbound offers. | Career | [repo](https://github.com/thomascherickal/inbound-signal-scorer) |
+| <img src="https://thomascherickal.github.io/Rust-AI-Learning-Path/rust-ai-learning/icons/icon-192.png" width="40" height="40" alt=""> | [Rust AI Learning Path](https://thomascherickal.github.io/Rust-AI-Learning-Path/rust-ai-learning/) | A 150-day path through Rust, AI and Go engineering. | Learning | [repo](https://github.com/thomascherickal/Rust-AI-Learning-Path) |
+
+Every icon is a glass scene drawn for its app, so no two look alike.
+
+```mermaid
+flowchart LR
+  S[PWA App Store] --> P[Productivity: Uriel]
+  S --> C[Content: Newsletter Creator]
+  S --> F[Finance: Sovereign Budget]
+  S --> K[Career: ATS, LinkedIn, Roadmap, Inbound]
+  S --> T[AI Tools: AI Tool Finder]
+  S --> L[Learning: Rust AI Learning Path]
+  classDef hub fill:#f9dca4,stroke:#8a4a0a,color:#111827
+  classDef cat fill:#e4deff,stroke:#6025c0,color:#111827
+  class S hub
+  class P,C,F,K,T,L cat
+```
+
+<p>
+  <img src="docs/screenshots/desktop-light.png" width="68%" alt="The store in the Light look">
+  <img src="docs/screenshots/mobile-techno.png" width="26%" alt="The store in the Techno look on a phone">
+</p>
+
+## Install the store
+
+1. Open https://thomascherickal.github.io/PWA-App-Store/.
+2. Chrome or Edge: select **Install the store** in the header, or the install icon in the address bar. Android: menu, then **Install app**. iPhone and iPad: Share, then **Add to Home Screen**.
+3. Each app installs the same way from its own page. Its **Install** button in the store shows the steps for your browser.
+
+```mermaid
+flowchart LR
+  V[Visit the store] --> P{Browser}
+  P -->|Chrome, Edge| C[Install button]
+  P -->|Android| A[Menu, Install app]
+  P -->|iPhone, iPad| I[Share, Add to Home Screen]
+  C --> D[Store on your home screen, works offline]
+  A --> D
+  I --> D
+  classDef s fill:#cce3fd,stroke:#1e40af,color:#111827
+  classDef d fill:#caecc8,stroke:#046049,color:#111827
+  class V,P,C,A,I s
+  class D d
+```
+
+## Quick start
+
+```bash
+npm install          # dev tools only; the store itself has no runtime dependencies
+npm run serve        # http://localhost:4173/
+npm test             # unit, integration, smoke, security and performance suites
+npm run test:e2e     # Playwright on desktop and mobile
+npm run add-app -- Budget-Tracker   # add a repo to the catalog
+```
+
+```mermaid
+flowchart LR
+  A[apps.json catalog] --> B[Store page]
+  B --> C[Search and filters]
+  B --> D[App details]
+  D --> E[Open the app in its own repo's site]
+  E --> F[Install from the app's page]
+  classDef data fill:#f9dca4,stroke:#8a4a0a,color:#111827
+  classDef ui fill:#cce3fd,stroke:#1e40af,color:#111827
+  classDef out fill:#caecc8,stroke:#046049,color:#111827
+  class A data
+  class B,C,D ui
+  class E,F out
+```
+
+## Features
+
+- **Searchable cards** with instant fuzzy search across names, tags, categories and descriptions, category chips with counts, sorting and an "Installable only" switch.
+- **Six looks** from Uriel: Light, Dark, Playful, Professional, Artistic and Techno. Press <kbd>T</kbd> or the ◐ button to step through them; every colour pair is contrast-tested.
+- **Honest install flow**: browsers only install a PWA from its own page, so each app's details give the exact steps for Chrome, Edge, Android, Samsung Internet, iPhone, iPad and Safari.
+- **The store is a PWA itself**: installable, works offline from its cache, and fetches the catalog fresh when online.
+- **Favourites and "Jump back in"** for recently opened apps, kept on your device only.
+- **Live health badges** from a daily check of every app's URL.
+- **Feeds**: `feed.json`, `rss.xml`, `sitemap.xml` and `llms.txt` are generated from the catalog.
+- **Keyboard first**: <kbd>/</kbd> or <kbd>Ctrl</kbd>+<kbd>K</kbd> search, <kbd>F</kbd> favourites, <kbd>?</kbd> help, <kbd>Esc</kbd> closes.
+
+## How it fits together
+
+```mermaid
+flowchart TB
+  subgraph Browser
+    I[index.html] --> M[src/main.js]
+    M --> APP[src/app.js]
+    APP --> UI[src/ui/*]
+    APP --> S[src/search.js]
+    M --> SW[sw.js service worker]
+  end
+  subgraph Repo automation
+    W1[Weekly discovery] --> CAT[data/apps.json]
+    W2[Daily health check] --> H[data/health.json]
+    CAT --> FEEDS[feeds and sitemap]
+  end
+  CAT --> M
+  H --> M
+  classDef web fill:#cce3fd,stroke:#1e40af,color:#111827
+  classDef auto fill:#e4deff,stroke:#6025c0,color:#111827
+  class I,M,APP,UI,S,SW web
+  class W1,W2,CAT,H,FEEDS auto
+```
+
+There is no build step: the browser loads plain ES modules, and GitHub Pages serves the repository as it is. Catalog text is rendered with text nodes only, and a strict Content Security Policy blocks inline code.
+
+## Adding an app
+
+See [docs/adding-an-app.md](docs/adding-an-app.md). In short: `npm run add-app -- <repo>`, or let the weekly discovery workflow open a pull request for any new PWA it finds in your account.
+
+## Quality rules
+
+100% coverage, no code file over 100 lines, linting, duplicate detection, docs with coloured diagrams and a commit gate. See [AGENTS.md](AGENTS.md), [metrics.md](metrics.md) and [test-time-report.md](test-time-report.md).
+
+## AI
+
+The store uses no AI. If an AI feature is ever added, it must connect only with an API key the user provides, never with subscription usage.
+
+## License
+
+MIT © Thomas Cherickal.
