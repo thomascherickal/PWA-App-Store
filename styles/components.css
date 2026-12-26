@@ -220,6 +220,54 @@
   color: var(--ink-muted);
   cursor: pointer;
 }
+/* Screenshots: a sideways-scrolling strip of glass frames inside the details panel. */
+.shots h3 {
+  margin: 0 0 8px;
+}
+.shots__strip {
+  list-style: none;
+  margin: 0;
+  padding: 4px 4px 12px;
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  border-radius: calc(12px + var(--radius-boost, 0px));
+}
+.shots__item {
+  flex: none;
+  scroll-snap-align: start;
+}
+.shots__link {
+  display: block;
+  padding: 6px;
+  border-radius: calc(12px + var(--radius-boost, 0px));
+  background-color: color-mix(in srgb, var(--bg-surface) 55%, transparent);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow:
+    0 14px 30px -18px rgba(0, 0, 0, 0.5),
+    0 10px 30px -20px color-mix(in srgb, var(--glow-1) 60%, transparent),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  transition: transform 0.15s ease;
+}
+.shots__link:hover {
+  transform: translateY(-2px);
+}
+.shots__link img {
+  display: block;
+  height: clamp(170px, 32vh, 240px);
+  width: auto;
+  max-width: none;
+  border-radius: calc(8px + var(--radius-boost, 0px));
+  background: var(--bg-surface);
+}
+@media (prefers-reduced-motion: reduce) {
+  .shots__link {
+    transition: none;
+  }
+}
 .tags {
   list-style: none;
   padding: 0;

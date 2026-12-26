@@ -93,6 +93,7 @@ flowchart LR
 - **Six looks** from Uriel: Light, Dark, Playful, Professional, Artistic and Techno. Dark is the default. Press <kbd>T</kbd> or the ◐ button to step through them; every colour pair is contrast-tested.
 - **Honest install flow**: browsers only install a PWA from its own page, so each app's details give the exact steps for Chrome, Edge, Android, Samsung Internet, iPhone, iPad and Safari.
 - **The store is a PWA itself**: installable, works offline from its cache, and fetches the catalog fresh when online.
+- **Screenshots** in the details panel for apps that have them, lazy-loaded in a sideways strip.
 - **Favourites and "Jump back in"** for recently opened apps, kept on your device only.
 - **Live health badges** from a daily check of every app's URL.
 - **Feeds**: `feed.json`, `rss.xml`, `sitemap.xml` and `llms.txt` are generated from the catalog.
@@ -166,4 +167,24 @@ flowchart LR
   class A,B start
   class C,D look
   class E,F done
+```
+
+## App screenshots
+
+Uriel and the Custom Newsletter Creator show screenshots in their details panel, a desktop view and a phone view, both in their Dark look. The **Screenshots** strip (`src/ui/screenshots.js`) sits above the long description on a glass frame and scrolls sideways; it takes keyboard focus so the arrow keys scroll it too. Each image loads lazily with its width and height set, so the panel does not jump, and tapping one opens the full-size image in a new tab. Apps without screenshots show no section at all.
+
+The images live in `screenshots/<slug>/` and are listed in `data/apps.json` (see [Adding an app](docs/adding-an-app.md#screenshots)). They are not part of the offline install, which keeps the first install light; the service worker caches each one the first time it is shown. `tests/unit/screenshots.test.js` covers the strip and the catalog rules, and `tests/e2e/screenshots.spec.js` opens Uriel's details on desktop, phone and tablet and checks that both images load in every look.
+
+```mermaid
+flowchart LR
+  A[data/apps.json screenshots] --> B[Details panel]
+  B --> C[Lazy images in a glass strip]
+  C --> D[Service worker runtime cache]
+  C --> E[Full size in a new tab]
+  classDef data fill:#1e2431,stroke:#e0ac6a,color:#e8ecf2
+  classDef ui fill:#7c3aed,stroke:#22d3ee,color:#ffffff
+  classDef out fill:#046049,stroke:#43d7b2,color:#ffffff
+  class A data
+  class B,C ui
+  class D,E out
 ```

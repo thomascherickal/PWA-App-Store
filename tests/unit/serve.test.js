@@ -25,6 +25,7 @@ describe('static server', () => {
     expect(home.headers.get('content-type')).toBe('text/html');
     expect((await fetch(`${base}/manifest.webmanifest`)).headers.get('content-type')).toBe('application/manifest+json');
     expect((await fetch(`${base}/icons/icon-192.png`)).headers.get('content-type')).toBe('image/png');
+    expect((await fetch(`${base}/screenshots/uriel/desktop.webp`)).headers.get('content-type')).toBe('image/webp');
     expect((await fetch(`${base}/LICENSE`)).headers.get('content-type')).toBe('application/octet-stream');
     expect((await fetch(`${base}/nope.js`)).status).toBe(404);
     expect((await fetch(`${base}/..%2f..%2fetc%2fpasswd`)).status).toBe(404);

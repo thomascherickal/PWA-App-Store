@@ -31,6 +31,6 @@ flowchart LR
 
 - Switch the repo to public (or keep a paid plan) so GitHub Pages can serve it, then enable Pages with "GitHub Actions" as the source.
 - Turn the five web apps into installable PWAs by adding a manifest and service worker to each repo, then flip `pwa` to `true`.
-- Add screenshots to catalog entries for richer detail panels.
+- Add screenshots for the other apps (Uriel and the Custom Newsletter Creator have them).
 - Optionally link the store from the main site at thomascherickal.github.io.
 - Check the launch splash runs smoothly on a low-end phone.
