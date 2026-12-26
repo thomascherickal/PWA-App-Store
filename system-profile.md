@@ -14,6 +14,8 @@ flowchart LR
 
 Launch splash: it runs once per launch for about 3 seconds and uses only CSS transitions and timers, with no GPU work beyond the browser's own compositing of the blurred glass. It is skipped with reduced motion.
 
+Screenshots: the four WebP files add about 200 KB in all (Uriel 58 KB and 31 KB, Custom Newsletter Creator 71 KB and 41 KB). They are not precached, so installing the store downloads nothing extra; each image is fetched lazily, decoded off the main thread (`decoding="async"`) and kept in the runtime cache after its first view. Width and height are set, so no layout shift.
+
 <!-- profile:start -->
 _Filled in by the first profiled run._
 <!-- profile:end -->

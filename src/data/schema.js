@@ -13,7 +13,25 @@ export function isHttpsUrl(value) {
   }
 }
 
-const optionalErrors = (app, at) => ('summary' in app && (typeof app.summary !== 'string' || !app.summary.trim()) ? [`${at}.summary must be text`] : []);
+export const SHOT_FORMS = Object.freeze(['wide', 'narrow']);
+const SHOT_SRC = /^screenshots\/[a-z0-9-]+\/[\w-]+\.(?:webp|png|jpe?g)$/;
+const isText = (value) => typeof value === 'string' && value.trim() !== '';
+
+/** Problems with the optional screenshots list: same-origin image paths, alt text and a wide or narrow form. */
+function screenshotErrors(app, at) {
+  if (!('screenshots' in app)) return [];
+  if (!Array.isArray(app.screenshots)) return [`${at}.screenshots must be a list`];
+  return app.screenshots.flatMap((shot, i) => {
+    const where = `${at}.screenshots[${i}]`;
+    if (!shot || typeof shot !== 'object') return [`${where} must be an object`];
+    const errors = SHOT_SRC.test(shot.src) ? [] : [`${where}.src must be a screenshots/<slug>/ image path`];
+    if (!isText(shot.alt)) errors.push(`${where}.alt must be text`);
+    if (!SHOT_FORMS.includes(shot.form)) errors.push(`${where}.form must be wide or narrow`);
+    return errors;
+  });
+}
+
+const optionalErrors = (app, at) => [...('summary' in app && !isText(app.summary) ? [`${at}.summary must be text`] : []), ...screenshotErrors(app, at)];
 
 /** Returns a list of problems with one app entry; an empty list means it is valid. */
 export function validateApp(app, index = 0) {
@@ -23,7 +41,7 @@ export function validateApp(app, index = 0) {
   if (errors.length) return errors;
   if (!SLUG.test(app.slug)) errors.push(`${at}.slug must be kebab-case`);
   for (const key of ['name', 'tagline', 'description', 'repo']) {
-    if (typeof app[key] !== 'string' || !app[key].trim()) errors.push(`${at}.${key} must be text`);
+    if (!isText(app[key])) errors.push(`${at}.${key} must be text`);
   }
   if (!isHttpsUrl(app.url)) errors.push(`${at}.url must be an https URL`);
   if (app.icon !== undefined && !isHttpsUrl(app.icon)) errors.push(`${at}.icon must be an https URL`);

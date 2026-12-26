@@ -33,7 +33,7 @@ jobs:
       - name: Stage only the files the store serves
         run: |
           mkdir _site
-          cp -r index.html 404.html manifest.webmanifest sw.js robots.txt feed.json rss.xml sitemap.xml llms.txt LICENSE src styles icons data _site/
+          cp -r index.html 404.html manifest.webmanifest sw.js robots.txt feed.json rss.xml sitemap.xml llms.txt LICENSE src styles icons data screenshots _site/
       - uses: actions/configure-pages@v5
         with:
           enablement: true

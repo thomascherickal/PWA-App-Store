@@ -46,6 +46,7 @@ export const SHELL = [
   'src/ui/detail.js',
   'src/ui/grid.js',
   'src/ui/help.js',
+  'src/ui/screenshots.js',
   'src/ui/icon.js',
   'src/ui/theme-picker.js',
   'src/ui/theme-chip.js',

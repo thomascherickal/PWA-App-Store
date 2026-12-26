@@ -59,3 +59,18 @@ flowchart LR
   style D fill:#7a4e00,color:#ffffff
   style E fill:#7a4e00,color:#ffffff
 ```
+
+## Screenshots
+
+An app can list optional `screenshots`: each item has a `src` under `screenshots/<slug>/`, an `alt` text and a `form` of `wide` (1280×800) or `narrow` (390×844). Save WebP files under about 250 KB. Do not add them to `src/sw-shell.js`: the service worker caches them the first time someone opens the app's details.
+
+```mermaid
+flowchart LR
+  A[screenshots in apps.json] --> B[screenshots/slug/*.webp]
+  B --> C[Details panel strip]
+  C --> D[Runtime cache]
+  style A fill:#1f4e5f,color:#ffffff
+  style B fill:#3b3b58,color:#ffffff
+  style C fill:#7a4e00,color:#ffffff
+  style D fill:#046049,color:#ffffff
+```

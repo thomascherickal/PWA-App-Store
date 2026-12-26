@@ -4,6 +4,7 @@ import { pwaBadge, healthBadge } from './badges.js';
 import { favoriteButton } from './card.js';
 import { themeChip } from './theme-chip.js';
 import { renderMarkdown } from '../markdown.js';
+import { screenshotStrip } from './screenshots.js';
 import { loadDetail } from '../data/details.js';
 import { installSteps, installUrl, PLATFORM_LABELS } from '../install-steps.js';
 
@@ -51,6 +52,7 @@ export function appDetail(app, ctx) {
       { class: 'tags', 'aria-label': 'Tags' },
       (app.tags ?? []).map((t) => h('li', { class: 'chip chip--tag', text: `#${t}` })),
     ),
+    screenshotStrip(app.screenshots),
     long,
     h('h3', { text: app.pwa ? `Install on ${PLATFORM_LABELS[ctx.platform]}` : 'How to keep it handy' }),
     h(

@@ -15,7 +15,19 @@
       "pwa": true,
       "updated": "2026-12-23",
       "added": "2026-12-23",
-      "summary": "Uriel is a free, open-source personal assistant for deadlines, habits, focus sessions and weekly reviews. It signs you in with a local email and PIN, keeps an encrypted vault on your device, offers six colour themes, and connects to AI providers only when you add your own API key."
+      "summary": "Uriel is a free, open-source personal assistant for deadlines, habits, focus sessions and weekly reviews. It signs you in with a local email and PIN, keeps an encrypted vault on your device, offers six colour themes, and connects to AI providers only when you add your own API key.",
+      "screenshots": [
+        {
+          "src": "screenshots/uriel/desktop.webp",
+          "alt": "Uriel's Command dashboard in the Dark look, showing the Game Dev Cockpit with build-plan, check-in, sleep-window and MCP summary cards, role KPIs, quick actions and two Anchor Projects at 30% and 10%.",
+          "form": "wide"
+        },
+        {
+          "src": "screenshots/uriel/mobile.webp",
+          "alt": "Uriel on a phone in the Dark look, showing the Game Dev Cockpit summary cards (2 active builds, 10:30/18:00 check-in and review, sleep window, MCP inbox) above the bottom navigation bar.",
+          "form": "narrow"
+        }
+      ]
     },
     {
       "slug": "custom-newsletter-creator",
@@ -30,7 +42,19 @@
       "pwa": true,
       "updated": "2026-12-22",
       "added": "2026-12-23",
-      "summary": "Build a newsletter on any topic in six stages: choose topics and a theme, edit sections, set the layout and reader list, add a sponsor, check a live preview, then ship to Kit or your chosen tool. A 100-point issue score, six themes, encrypted local work. Free, MIT."
+      "summary": "Build a newsletter on any topic in six stages: choose topics and a theme, edit sections, set the layout and reader list, add a sponsor, check a live preview, then ship to Kit or your chosen tool. A 100-point issue score, six themes, encrypted local work. Free, MIT.",
+      "screenshots": [
+        {
+          "src": "screenshots/custom-newsletter-creator/desktop.webp",
+          "alt": "Custom Newsletter Creator in the Dark look on stage 5, Live preview, showing a sample issue of \"The Weekend Gardener\" with its inbox preview, masthead and welcome text next to the palette and layout controls",
+          "form": "wide"
+        },
+        {
+          "src": "screenshots/custom-newsletter-creator/mobile.webp",
+          "alt": "Custom Newsletter Creator in the Dark look on a phone, stage 5 Live preview in mobile width, showing the inbox preview and the masthead and welcome text of the sample newsletter \"The Weekend Gardener\"",
+          "form": "narrow"
+        }
+      ]
     },
     {
       "slug": "budget-tracker",
