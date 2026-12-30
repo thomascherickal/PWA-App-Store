@@ -22,24 +22,29 @@ flowchart LR
 ## Lines of code
 
 <!-- lines:start -->
-_Updated 2026-12-26_
+_Updated 2026-12-30_
 
 | Group | Files | Lines |
 | --- | --- | --- |
 | Tests: E2E (Playwright) | 7 | 220 |
 | Tests: unit, integration, smoke, security, performance | 36 | 2114 |
-| JavaScript: app (src) | 32 | 1160 |
+| JavaScript: app (src) | 32 | 1170 |
 | JavaScript: tooling (scripts, config) | 21 | 642 |
 | CSS | 9 | 1250 |
 | HTML | 2 | 130 |
-| JSON and manifests | 8 | 250 |
-| Markdown | 18 | 834 |
+| JSON and manifests | 8 | 530 |
+| Markdown | 28 | 1227 |
 | YAML (CI) | 4 | 120 |
-| **Total** | **137** | **6720** |
+| **Total** | **147** | **7403** |
 <!-- lines:end -->
 
 ## Coverage
 
 <!-- coverage:start -->
-_Run `npm run test:coverage` to fill this in._
+| Measure | Covered |
+| --- | --- |
+| statements | 100% |
+| branches | 100% |
+| functions | 100% |
+| lines | 100% |
 <!-- coverage:end -->

@@ -160,6 +160,276 @@
       "updated": "2026-12-23",
       "added": "2026-12-23",
       "summary": "A 150-day learning platform covering Rust, Python, PyTorch, LLM engineering, AI agents, Go and MLOps across 12 phases and 57 projects. Follow a daily syllabus, track progress and streaks, keep notes, and set your own start date. Includes a resource library, and works offline once installed."
+    },
+    {
+      "slug": "star-vault",
+      "name": "STAR Vault",
+      "tagline": "Keep your interview stories in STAR format and rehearse them against the clock.",
+      "description": "Write interview stories in STAR format, pin five proof stories and rehearse each one aloud against a timer. A free, offline companion to Chapter 8 of RECRUITED, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "repo": "star-vault",
+      "url": "https://thomascherickal.github.io/star-vault/",
+      "icon": "https://thomascherickal.github.io/star-vault/icons/icon-192.png",
+      "category": "Career",
+      "tags": ["interview", "star-method", "practice", "recruited", "offline"],
+      "pwa": true,
+      "updated": "2026-12-30",
+      "added": "2026-12-30",
+      "summary": "Write your interview stories in STAR format with a live speaking-time estimate and a check that every result carries a number. Pin five proof stories, find the right one for any of 30 behavioural questions, and rehearse against a timer. It goes with Chapter 8 of RECRUITED, works offline and keeps your data in your browser.",
+      "screenshots": [
+        {
+          "src": "screenshots/star-vault/desktop.webp",
+          "alt": "STAR Vault's Stories screen in the Dark look, with the sample-data banner, a search box with tag and requirement filters, and three sample story cards (The slow build, The midnight outage, Helping a new joiner) showing speaking times and whether each result has a number.",
+          "form": "wide"
+        },
+        {
+          "src": "screenshots/star-vault/mobile.webp",
+          "alt": "STAR Vault on a phone in the Dark look, showing the Stories tab with the Remove sample data and New story buttons, the search and filter panel, and the first story card, The slow build.",
+          "form": "narrow"
+        }
+      ]
+    },
+    {
+      "slug": "pipeline-board",
+      "name": "Pipeline Board",
+      "tagline": "Keep every job application on one board, from wishlist to offer.",
+      "description": "Track every job application on a six-column board with today's tasks, an activity log per job and the day 3, 7 and 14 follow-up rhythm. A free, offline companion to Chapter 7 of RECRUITED, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "repo": "pipeline-board",
+      "url": "https://thomascherickal.github.io/pipeline-board/",
+      "icon": "https://thomascherickal.github.io/pipeline-board/icons/icon-192.png",
+      "category": "Career",
+      "tags": ["job-search", "tracker", "kanban", "follow-up", "recruited", "offline"],
+      "pwa": true,
+      "updated": "2026-12-30",
+      "added": "2026-12-30",
+      "summary": "Track every job application on a six-column board, from wishlist to offer. It opens on today's tasks: overdue, due today, gone quiet and no next step. Each card keeps an activity log, a saved copy of the job description and the day 3, 7 and 14 follow-up rhythm from Chapter 7 of RECRUITED. Calendar reminders and CSV included.",
+      "screenshots": [
+        {
+          "src": "screenshots/pipeline-board/desktop.webp",
+          "alt": "Pipeline Board's Today screen in the Dark look, asking What do I need to do today? with counters for 1 overdue, 1 due today, 2 gone quiet and 1 with no next step, above an overdue follow-up for a Backend Engineer role at Northwind Labs with Done, Move to tomorrow, Open and .ics buttons.",
+          "form": "wide"
+        },
+        {
+          "src": "screenshots/pipeline-board/mobile.webp",
+          "alt": "Pipeline Board on a phone in the Dark look, showing the Today screen's four task counters and an overdue Northwind Labs card with Done, Move to tomorrow, Open and .ics buttons.",
+          "form": "narrow"
+        }
+      ]
+    },
+    {
+      "slug": "vest-view",
+      "name": "Vest View",
+      "tagline": "See what a job offer really pays, year by year.",
+      "description": "Turn salary, bonus, RSUs, options, cliffs and vesting into a year-by-year view of what an offer pays, in any currency, and compare up to four offers. A free, offline companion to Chapter 8 of RECRUITED, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "repo": "vest-view",
+      "url": "https://thomascherickal.github.io/vest-view/",
+      "icon": "https://thomascherickal.github.io/vest-view/icons/icon-192.png",
+      "category": "Career",
+      "tags": ["offers", "compensation", "equity", "vesting", "recruited", "offline"],
+      "pwa": true,
+      "updated": "2026-12-30",
+      "added": "2026-12-30",
+      "summary": "See what a job offer really pays over five years: salary, bonus, sign-on, RSUs, options, cliffs and vesting, in any currency. Set a cautious equity value beside face value, see what you keep if you leave in any month, and compare up to four offers side by side. It goes with Chapter 8 of RECRUITED. Estimates before tax.",
+      "screenshots": [
+        {
+          "src": "screenshots/vest-view/desktop.webp",
+          "alt": "Vest View's Offers screen in the Dark look, with two sample offers, Offer A and Offer B in USD, each drawn as a five-year stacked bar chart of base, bonus, sign-on, equity and benefits with a dashed line for the cautious total.",
+          "form": "wide"
+        },
+        {
+          "src": "screenshots/vest-view/mobile.webp",
+          "alt": "Vest View on a phone in the Dark look, showing Offer A's five-year stacked bar chart with its legend, and totals of 142,000.00 for year 1 and 528,198.97 over four years at face value.",
+          "form": "narrow"
+        }
+      ]
+    },
+    {
+      "slug": "gap-drill",
+      "name": "Gap Drill",
+      "tagline": "Spaced-repetition flashcards for the skills a job asks for.",
+      "description": "List the skills a job asks for that you are still building, give each a deck and run a ten-minute spaced-repetition review. A free, offline companion to Chapters 1 and 8 of RECRUITED, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "repo": "gap-drill",
+      "url": "https://thomascherickal.github.io/gap-drill/",
+      "icon": "https://thomascherickal.github.io/gap-drill/icons/icon-192.png",
+      "category": "Career",
+      "tags": ["flashcards", "spaced-repetition", "skills", "learning", "recruited", "offline"],
+      "pwa": true,
+      "updated": "2026-12-30",
+      "added": "2026-12-30",
+      "summary": "Spaced-repetition flashcards for the skills a job asks for and you are still building. List your skill gaps in priority order, give each one a deck, and run a ten-minute review on a fixed, predictable schedule. Eight starter decks and CSV import are included. It goes with Chapters 1 and 8 of RECRUITED and works offline.",
+      "screenshots": [
+        {
+          "src": "screenshots/gap-drill/desktop.webp",
+          "alt": "Gap Drill's Drill screen in the Dark look, with 15 cards ready, a Start button that stops at ten minutes, and a suggestion to drill SQL next because it appears in 14 of 20 postings and is rated 1 of 4.",
+          "form": "wide"
+        },
+        {
+          "src": "screenshots/gap-drill/mobile.webp",
+          "alt": "Gap Drill on a phone in the Dark look, showing the Drill tab with 15 cards ready, the Start button and the suggestion to drill SQL next.",
+          "form": "narrow"
+        }
+      ]
+    },
+    {
+      "slug": "keyword-match",
+      "name": "Keyword Match",
+      "tagline": "See which skills a job asks for that your resume does not show.",
+      "description": "Compare a job description with your resume and see which required and preferred skills are missing, traced to the lines that ask for them. A free, offline companion to Chapters 1 and 4 of RECRUITED, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "repo": "keyword-match",
+      "url": "https://thomascherickal.github.io/keyword-match/",
+      "icon": "https://thomascherickal.github.io/keyword-match/icons/icon-192.png",
+      "category": "Career",
+      "tags": ["resume", "keywords", "job-description", "skills", "recruited", "offline"],
+      "pwa": true,
+      "updated": "2026-12-30",
+      "added": "2026-12-30",
+      "summary": "Paste a job description and your resume, and see which required and preferred skills your resume does not show. A built-in dictionary traces every finding to a line of text, and saved comparisons count which skills repeat across postings. It is a word comparison, not an ATS score. It goes with Chapters 1 and 4 of RECRUITED.",
+      "screenshots": [
+        {
+          "src": "screenshots/keyword-match/desktop.webp",
+          "alt": "Keyword Match's Compare screen in the Dark look, with a sample job description asking for Python, SQL, Kubernetes, AWS, CI/CD and Terraform beside a sample resume, each with an option to open a text file instead.",
+          "form": "wide"
+        },
+        {
+          "src": "screenshots/keyword-match/mobile.webp",
+          "alt": "Keyword Match on a phone in the Dark look, showing the Compare tab with the sample job description in its text box above the option to open a text file.",
+          "form": "narrow"
+        }
+      ]
+    },
+    {
+      "slug": "sprint-week",
+      "name": "Sprint Week",
+      "tagline": "Plan your job search in weekly sprints, with focus blocks and a Friday review.",
+      "description": "Run your job search in weekly sprints with three goals, a focus timer, a one-minute check-in and a Friday review. A free, offline companion to Chapter 9 of RECRUITED and its 30-Day Execution Checklist, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "repo": "sprint-week",
+      "url": "https://thomascherickal.github.io/sprint-week/",
+      "icon": "https://thomascherickal.github.io/sprint-week/icons/icon-192.png",
+      "category": "Career",
+      "tags": ["planning", "focus", "job-search", "productivity", "recruited", "offline"],
+      "pwa": true,
+      "updated": "2026-12-30",
+      "added": "2026-12-30",
+      "summary": "Plan your job search in weekly sprints: three goals a week, a focus timer, a one-minute daily check-in and a Friday review that fills in next week. It includes the four sprints from the 30-Day Execution Checklist in Chapter 9 of RECRUITED, so you can start on day one. It works offline and keeps your data in your browser.",
+      "screenshots": [
+        {
+          "src": "screenshots/sprint-week/desktop.webp",
+          "alt": "Sprint Week's Today screen in the Dark look, with today's one thing (Send the draft to Sam), a focus panel set to Rewrite the headline and About section with Start 25 minutes and Rest 5 minutes buttons, and the one-minute check-in form.",
+          "form": "wide"
+        },
+        {
+          "src": "screenshots/sprint-week/mobile.webp",
+          "alt": "Sprint Week on a phone in the Dark look, showing the Today tab with the one thing for today, the focus panel and its Start 25 minutes and Rest 5 minutes buttons, and the start of the check-in.",
+          "form": "narrow"
+        }
+      ]
+    },
+    {
+      "slug": "readme-doctor",
+      "name": "README Doctor",
+      "tagline": "Score your portfolio README against 24 rules and see what to fix.",
+      "description": "Paste a portfolio README and get a score out of 100 against 24 rules, with fixes listed by the points they are worth. A free, offline companion to Chapter 5 of RECRUITED, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "repo": "readme-doctor",
+      "url": "https://thomascherickal.github.io/readme-doctor/",
+      "icon": "https://thomascherickal.github.io/readme-doctor/icons/icon-192.png",
+      "category": "Career",
+      "tags": ["readme", "portfolio", "github", "markdown", "recruited", "offline"],
+      "pwa": true,
+      "updated": "2026-12-30",
+      "added": "2026-12-30",
+      "summary": "Paste or open a portfolio README and get a score out of 100 against 24 rules, with fixes listed biggest first by the points they are worth. A template builder starts a new README from the book's five headings, and My Three tracks your pinned projects over time. It reads text only. It goes with Chapter 5 of RECRUITED.",
+      "screenshots": [
+        {
+          "src": "screenshots/readme-doctor/desktop.webp",
+          "alt": "README Doctor's Check screen in the Dark look, with a sample Receipt Sorter README in the Markdown box, a score of 69 out of 100 marked Needs work, and a list of fixes headed by A link to a live demo or video (+4).",
+          "form": "wide"
+        },
+        {
+          "src": "screenshots/readme-doctor/mobile.webp",
+          "alt": "README Doctor on a phone in the Dark look, showing the Check tab with the sample README, the option to open a .md file, and the Weak example and Strong example buttons.",
+          "form": "narrow"
+        }
+      ]
+    },
+    {
+      "slug": "referral-ledger",
+      "name": "Referral Ledger",
+      "tagline": "A private list of people who could refer you, every ask and every thank you.",
+      "description": "Keep the people who could refer you, every conversation, every ask and every thank you in one private list that never sends anything. A free, offline companion to Chapters 7 and 10 of RECRUITED, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "repo": "referral-ledger",
+      "url": "https://thomascherickal.github.io/referral-ledger/",
+      "icon": "https://thomascherickal.github.io/referral-ledger/icons/icon-192.png",
+      "category": "Career",
+      "tags": ["networking", "referrals", "contacts", "follow-up", "recruited", "offline"],
+      "pwa": true,
+      "updated": "2026-12-30",
+      "added": "2026-12-30",
+      "summary": "Keep a private list of the people who could refer you, with every conversation, ask and thank you. It guards against asking the same person twice in a week, tracks weekly targets for warm messages and asks, schedules follow-ups and reminds you to say thanks. It never sends anything. It goes with Chapters 7 and 10 of RECRUITED.",
+      "screenshots": [
+        {
+          "src": "screenshots/referral-ledger/desktop.webp",
+          "alt": "Referral Ledger's This Week screen in the Dark look, with a reminder to say thank you to Sam Okafor, progress bars for 1 of 5 warm messages and 1 of 2 asks, and a follow-up due with Priya Nair.",
+          "form": "wide"
+        },
+        {
+          "src": "screenshots/referral-ledger/mobile.webp",
+          "alt": "Referral Ledger on a phone in the Dark look, showing the This Week tab with the thanks owed to Sam Okafor, a Log thanks button and the 1 of 5 warm messages counter.",
+          "form": "narrow"
+        }
+      ]
+    },
+    {
+      "slug": "rejection-retro",
+      "name": "Rejection Retro",
+      "tagline": "Log each rejection, find the pattern and fix one thing this week.",
+      "description": "Record each rejection by stage and cause, let fixed and visible rules find the pattern, and keep a short list of what to fix this week. A free, offline companion to Chapter 10 of RECRUITED, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "repo": "rejection-retro",
+      "url": "https://thomascherickal.github.io/rejection-retro/",
+      "icon": "https://thomascherickal.github.io/rejection-retro/icons/icon-192.png",
+      "category": "Career",
+      "tags": ["rejection", "feedback", "job-search", "reflection", "recruited", "offline"],
+      "pwa": true,
+      "updated": "2026-12-30",
+      "added": "2026-12-30",
+      "summary": "Log each rejection by stage and cause in a few seconds, then let fixed, visible rules find the pattern and suggest one fix at a time. Keep a short list of what to fix this week, see the whole picture by cause and stage, and draft a short, polite request for feedback. It goes with Chapter 10 of RECRUITED.",
+      "screenshots": [
+        {
+          "src": "screenshots/rejection-retro/desktop.webp",
+          "alt": "Rejection Retro's Log it screen in the Dark look, with a short form for the company, the stage where it ended, the main cause and how you know, under the note that company, stage and cause are enough.",
+          "form": "wide"
+        },
+        {
+          "src": "screenshots/rejection-retro/mobile.webp",
+          "alt": "Rejection Retro on a phone in the Dark look, showing the Log tab with the sample-data banner and the Log it form for company, stage, cause and how you know.",
+          "form": "narrow"
+        }
+      ]
+    },
+    {
+      "slug": "counter-coach",
+      "name": "Counter Coach",
+      "tagline": "A negotiation call script and email built from your own numbers.",
+      "description": "Turn the offer, your band and your results into a negotiation call script and email from fixed templates, then rehearse the replies. A free, offline companion to Chapter 8 of RECRUITED, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "repo": "counter-coach",
+      "url": "https://thomascherickal.github.io/counter-coach/",
+      "icon": "https://thomascherickal.github.io/counter-coach/icons/icon-192.png",
+      "category": "Career",
+      "tags": ["negotiation", "salary", "offers", "script", "recruited", "offline"],
+      "pwa": true,
+      "updated": "2026-12-30",
+      "added": "2026-12-30",
+      "summary": "Enter the offer, your band and your results, and get a negotiation call script and a counter email built from fixed templates. Rehearse the likely replies with practice cards, then record what was offered and agreed and get it in writing. It looks up no salaries and sends nothing. It goes with Chapter 8 of RECRUITED.",
+      "screenshots": [
+        {
+          "src": "screenshots/counter-coach/desktop.webp",
+          "alt": "Counter Coach's Your numbers screen in the Dark look, with the sample offer from Example Labs for a Data engineer, the recruiter's first name Priya, and a range of 100,000 to 120,000 with the anchor left blank at USD 115,000.",
+          "form": "wide"
+        },
+        {
+          "src": "screenshots/counter-coach/mobile.webp",
+          "alt": "Counter Coach on a phone in the Dark look, showing the Numbers tab with the sample offer's company, role, recruiter's first name and USD currency.",
+          "form": "narrow"
+        }
+      ]
     }
   ]
 }

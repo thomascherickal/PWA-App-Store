@@ -19,8 +19,48 @@ Every progressive web app by Thomas Cherickal in one place, at **https://thomasc
 | <img src="https://thomascherickal.github.io/Top-10-AI-Tools-Finder-App/icons/icon-192.png" width="40" height="40" alt=""> | [AI Tool Finder 2026](https://thomascherickal.github.io/Top-10-AI-Tools-Finder-App/) | Find the top 10 AI tools for your job. | AI Tools | [repo](https://github.com/thomascherickal/Top-10-AI-Tools-Finder-App) |
 | <img src="https://thomascherickal.github.io/inbound-signal-scorer/icons/icon-192.png" width="40" height="40" alt=""> | [Inbound Readiness Scorer](https://thomascherickal.github.io/inbound-signal-scorer/) | Score how ready your profile is for inbound offers. | Career | [repo](https://github.com/thomascherickal/inbound-signal-scorer) |
 | <img src="https://thomascherickal.github.io/Rust-AI-Learning-Path/icons/icon-192.png" width="40" height="40" alt=""> | [Rust AI Learning Path](https://thomascherickal.github.io/Rust-AI-Learning-Path/) | A 150-day path through Rust, AI and Go engineering. | Learning | [repo](https://github.com/thomascherickal/Rust-AI-Learning-Path) |
+| <img src="https://thomascherickal.github.io/star-vault/icons/icon-192.png" width="40" height="40" alt=""> | [STAR Vault](https://thomascherickal.github.io/star-vault/) | Keep your interview stories in STAR format and rehearse them against the clock. | Career | [repo](https://github.com/thomascherickal/star-vault) |
+| <img src="https://thomascherickal.github.io/pipeline-board/icons/icon-192.png" width="40" height="40" alt=""> | [Pipeline Board](https://thomascherickal.github.io/pipeline-board/) | Keep every job application on one board, from wishlist to offer. | Career | [repo](https://github.com/thomascherickal/pipeline-board) |
+| <img src="https://thomascherickal.github.io/vest-view/icons/icon-192.png" width="40" height="40" alt=""> | [Vest View](https://thomascherickal.github.io/vest-view/) | See what a job offer really pays, year by year. | Career | [repo](https://github.com/thomascherickal/vest-view) |
+| <img src="https://thomascherickal.github.io/gap-drill/icons/icon-192.png" width="40" height="40" alt=""> | [Gap Drill](https://thomascherickal.github.io/gap-drill/) | Spaced-repetition flashcards for the skills a job asks for. | Career | [repo](https://github.com/thomascherickal/gap-drill) |
+| <img src="https://thomascherickal.github.io/keyword-match/icons/icon-192.png" width="40" height="40" alt=""> | [Keyword Match](https://thomascherickal.github.io/keyword-match/) | See which skills a job asks for that your resume does not show. | Career | [repo](https://github.com/thomascherickal/keyword-match) |
+| <img src="https://thomascherickal.github.io/sprint-week/icons/icon-192.png" width="40" height="40" alt=""> | [Sprint Week](https://thomascherickal.github.io/sprint-week/) | Plan your job search in weekly sprints, with focus blocks and a Friday review. | Career | [repo](https://github.com/thomascherickal/sprint-week) |
+| <img src="https://thomascherickal.github.io/readme-doctor/icons/icon-192.png" width="40" height="40" alt=""> | [README Doctor](https://thomascherickal.github.io/readme-doctor/) | Score your portfolio README against 24 rules and see what to fix. | Career | [repo](https://github.com/thomascherickal/readme-doctor) |
+| <img src="https://thomascherickal.github.io/referral-ledger/icons/icon-192.png" width="40" height="40" alt=""> | [Referral Ledger](https://thomascherickal.github.io/referral-ledger/) | A private list of people who could refer you, every ask and every thank you. | Career | [repo](https://github.com/thomascherickal/referral-ledger) |
+| <img src="https://thomascherickal.github.io/rejection-retro/icons/icon-192.png" width="40" height="40" alt=""> | [Rejection Retro](https://thomascherickal.github.io/rejection-retro/) | Log each rejection, find the pattern and fix one thing this week. | Career | [repo](https://github.com/thomascherickal/rejection-retro) |
+| <img src="https://thomascherickal.github.io/counter-coach/icons/icon-192.png" width="40" height="40" alt=""> | [Counter Coach](https://thomascherickal.github.io/counter-coach/) | A negotiation call script and email built from your own numbers. | Career | [repo](https://github.com/thomascherickal/counter-coach) |
 
 Every icon is a glass scene drawn for its app, so no two look alike.
+
+The ten **RECRUITED companions** (STAR Vault to Counter Coach) go with Thomas Cherickal's book *RECRUITED: The Inbound Recruiter Blueprint*. Each is free, MIT licensed and fully offline, keeps its data in the browser with JSON export and import, ships with sample data you can remove and restore, offers six colour themes with their own layouts, and has an optional AI assistant that uses only your own OpenRouter API key.
+
+```mermaid
+flowchart LR
+  B[RECRUITED] --> C1[Ch 1, 4: Keyword Match, Gap Drill]
+  B --> C5[Ch 5: README Doctor]
+  B --> C7[Ch 7: Pipeline Board, Referral Ledger]
+  B --> C8[Ch 8: STAR Vault, Vest View, Counter Coach]
+  B --> C9[Ch 9: Sprint Week]
+  B --> C10[Ch 10: Rejection Retro]
+  classDef book fill:#f9dca4,stroke:#8a4a0a,color:#111827
+  classDef app fill:#e4deff,stroke:#6025c0,color:#111827
+  class B book
+  class C1,C5,C7,C8,C9,C10 app
+```
+
+```mermaid
+flowchart LR
+  U[Reader] --> A[Companion app]
+  A --> L[Browser storage]
+  L <--> J[JSON export and import]
+  A -. optional, own key .-> O[OpenRouter assistant]
+  classDef me fill:#cce3fd,stroke:#1e40af,color:#111827
+  classDef local fill:#caecc8,stroke:#046049,color:#111827
+  classDef ai fill:#f9dca4,stroke:#8a4a0a,color:#111827
+  class U,A me
+  class L,J local
+  class O ai
+```
 
 ```mermaid
 flowchart LR
@@ -28,12 +68,13 @@ flowchart LR
   S --> C[Content: Newsletter Creator]
   S --> F[Finance: Sovereign Budget]
   S --> K[Career: ATS, LinkedIn, Roadmap, Inbound]
+  S --> R[Career: ten RECRUITED companions]
   S --> T[AI Tools: AI Tool Finder]
   S --> L[Learning: Rust AI Learning Path]
   classDef hub fill:#f9dca4,stroke:#8a4a0a,color:#111827
   classDef cat fill:#e4deff,stroke:#6025c0,color:#111827
   class S hub
-  class P,C,F,K,T,L cat
+  class P,C,F,K,T,L,R cat
 ```
 
 <p>
@@ -171,7 +212,7 @@ flowchart LR
 
 ## App screenshots
 
-Uriel and the Custom Newsletter Creator show screenshots in their details panel, a desktop view and a phone view, both in their Dark look. The **Screenshots** strip (`src/ui/screenshots.js`) sits above the long description on a glass frame and scrolls sideways; it takes keyboard focus so the arrow keys scroll it too. Each image loads lazily with its width and height set, so the panel does not jump, and tapping one opens the full-size image in a new tab. Apps without screenshots show no section at all.
+Uriel, the Custom Newsletter Creator and the ten RECRUITED companions show screenshots in their details panel, a desktop view and a phone view. The **Screenshots** strip (`src/ui/screenshots.js`) sits above the long description on a glass frame and scrolls sideways; it takes keyboard focus so the arrow keys scroll it too. Each image loads lazily with its width and height set, so the panel does not jump, and tapping one opens the full-size image in a new tab. Apps without screenshots show no section at all.
 
 The images live in `screenshots/<slug>/` and are listed in `data/apps.json` (see [Adding an app](docs/adding-an-app.md#screenshots)). They are not part of the offline install, which keeps the first install light; the service worker caches each one the first time it is shown. `tests/unit/screenshots.test.js` covers the strip and the catalog rules, and `tests/e2e/screenshots.spec.js` opens Uriel's details on desktop, phone and tablet and checks that both images load in every look.
 

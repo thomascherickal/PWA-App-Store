@@ -9,6 +9,16 @@ const DETAIL_SLUGS = [
   'ai-tool-finder',
   'inbound-signal-scorer',
   'rust-ai-learning-path',
+  'star-vault',
+  'pipeline-board',
+  'vest-view',
+  'gap-drill',
+  'keyword-match',
+  'sprint-week',
+  'readme-doctor',
+  'referral-ledger',
+  'rejection-retro',
+  'counter-coach',
 ];
 export const SHELL = [
   './',

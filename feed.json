@@ -5,6 +5,175 @@
   "feed_url": "https://thomascherickal.github.io/PWA-App-Store/feed.json",
   "items": [
     {
+      "id": "counter-coach",
+      "url": "https://thomascherickal.github.io/counter-coach/",
+      "title": "Counter Coach",
+      "summary": "A negotiation call script and email built from your own numbers.",
+      "content_text": "Turn the offer, your band and your results into a negotiation call script and email from fixed templates, then rehearse the replies. A free, offline companion to Chapter 8 of RECRUITED, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "Career",
+        "negotiation",
+        "salary",
+        "offers",
+        "script",
+        "recruited",
+        "offline"
+      ]
+    },
+    {
+      "id": "gap-drill",
+      "url": "https://thomascherickal.github.io/gap-drill/",
+      "title": "Gap Drill",
+      "summary": "Spaced-repetition flashcards for the skills a job asks for.",
+      "content_text": "List the skills a job asks for that you are still building, give each a deck and run a ten-minute spaced-repetition review. A free, offline companion to Chapters 1 and 8 of RECRUITED, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "Career",
+        "flashcards",
+        "spaced-repetition",
+        "skills",
+        "learning",
+        "recruited",
+        "offline"
+      ]
+    },
+    {
+      "id": "keyword-match",
+      "url": "https://thomascherickal.github.io/keyword-match/",
+      "title": "Keyword Match",
+      "summary": "See which skills a job asks for that your resume does not show.",
+      "content_text": "Compare a job description with your resume and see which required and preferred skills are missing, traced to the lines that ask for them. A free, offline companion to Chapters 1 and 4 of RECRUITED, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "Career",
+        "resume",
+        "keywords",
+        "job-description",
+        "skills",
+        "recruited",
+        "offline"
+      ]
+    },
+    {
+      "id": "pipeline-board",
+      "url": "https://thomascherickal.github.io/pipeline-board/",
+      "title": "Pipeline Board",
+      "summary": "Keep every job application on one board, from wishlist to offer.",
+      "content_text": "Track every job application on a six-column board with today's tasks, an activity log per job and the day 3, 7 and 14 follow-up rhythm. A free, offline companion to Chapter 7 of RECRUITED, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "Career",
+        "job-search",
+        "tracker",
+        "kanban",
+        "follow-up",
+        "recruited",
+        "offline"
+      ]
+    },
+    {
+      "id": "readme-doctor",
+      "url": "https://thomascherickal.github.io/readme-doctor/",
+      "title": "README Doctor",
+      "summary": "Score your portfolio README against 24 rules and see what to fix.",
+      "content_text": "Paste a portfolio README and get a score out of 100 against 24 rules, with fixes listed by the points they are worth. A free, offline companion to Chapter 5 of RECRUITED, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "Career",
+        "readme",
+        "portfolio",
+        "github",
+        "markdown",
+        "recruited",
+        "offline"
+      ]
+    },
+    {
+      "id": "referral-ledger",
+      "url": "https://thomascherickal.github.io/referral-ledger/",
+      "title": "Referral Ledger",
+      "summary": "A private list of people who could refer you, every ask and every thank you.",
+      "content_text": "Keep the people who could refer you, every conversation, every ask and every thank you in one private list that never sends anything. A free, offline companion to Chapters 7 and 10 of RECRUITED, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "Career",
+        "networking",
+        "referrals",
+        "contacts",
+        "follow-up",
+        "recruited",
+        "offline"
+      ]
+    },
+    {
+      "id": "rejection-retro",
+      "url": "https://thomascherickal.github.io/rejection-retro/",
+      "title": "Rejection Retro",
+      "summary": "Log each rejection, find the pattern and fix one thing this week.",
+      "content_text": "Record each rejection by stage and cause, let fixed and visible rules find the pattern, and keep a short list of what to fix this week. A free, offline companion to Chapter 10 of RECRUITED, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "Career",
+        "rejection",
+        "feedback",
+        "job-search",
+        "reflection",
+        "recruited",
+        "offline"
+      ]
+    },
+    {
+      "id": "sprint-week",
+      "url": "https://thomascherickal.github.io/sprint-week/",
+      "title": "Sprint Week",
+      "summary": "Plan your job search in weekly sprints, with focus blocks and a Friday review.",
+      "content_text": "Run your job search in weekly sprints with three goals, a focus timer, a one-minute check-in and a Friday review. A free, offline companion to Chapter 9 of RECRUITED and its 30-Day Execution Checklist, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "Career",
+        "planning",
+        "focus",
+        "job-search",
+        "productivity",
+        "recruited",
+        "offline"
+      ]
+    },
+    {
+      "id": "star-vault",
+      "url": "https://thomascherickal.github.io/star-vault/",
+      "title": "STAR Vault",
+      "summary": "Keep your interview stories in STAR format and rehearse them against the clock.",
+      "content_text": "Write interview stories in STAR format, pin five proof stories and rehearse each one aloud against a timer. A free, offline companion to Chapter 8 of RECRUITED, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "Career",
+        "interview",
+        "star-method",
+        "practice",
+        "recruited",
+        "offline"
+      ]
+    },
+    {
+      "id": "vest-view",
+      "url": "https://thomascherickal.github.io/vest-view/",
+      "title": "Vest View",
+      "summary": "See what a job offer really pays, year by year.",
+      "content_text": "Turn salary, bonus, RSUs, options, cliffs and vesting into a year-by-year view of what an offer pays, in any currency, and compare up to four offers. A free, offline companion to Chapter 8 of RECRUITED, with six themes, data kept in your browser and an optional AI assistant on your own OpenRouter key.",
+      "date_published": "2026-12-30T00:00:00Z",
+      "tags": [
+        "Career",
+        "offers",
+        "compensation",
+        "equity",
+        "vesting",
+        "recruited",
+        "offline"
+      ]
+    },
+    {
       "id": "tech-jobs-roadmap",
       "url": "https://thomascherickal.github.io/Tech-Jobs-RoadMap-App/",
       "title": "AI Role Roadmap Generator",
