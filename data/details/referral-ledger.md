@@ -15,20 +15,21 @@
 
 ## How to use it
 
+The **Explanation** tab opens first: what the app does, how to use it, and a read-only preview of a fifth of the sample data.
+
 1. Add the people who know your work.
 2. Log each warm message, conversation and ask.
 3. Open **This Week** to see who to follow up with.
 4. Say thank you and log it.
-5. Keep each person updated on how things turned out.
 
 ## Privacy and offline use
 
-No sign-in, no tracking. Your contacts are never uploaded or synced. Your data stays in your browser, with JSON export and import. One button removes or restores the rich sample data. It works offline once loaded.
+No sign-in, no tracking. Your contacts are never uploaded or synced. Your data stays in your browser, with JSON export and import, and the app works offline once loaded. One button removes or restores the rich sample data.
 
 ## The AI assistant
 
-An optional sidebar assistant uses *your own OpenRouter API key*, and only what you ask it leaves the device. It offers free models by default, a model picker, **Explain the error** and **Fix the error** buttons, and ten sample questions plus your own saved ones. Heavy use on paid models costs money, and the app warns you.
+The **AI** button opens an optional assistant on *your own OpenRouter API key*, set in **AI settings**. Only your questions leave the device. It has free models by default, a model picker, **Explain the error** and **Fix the error** buttons, and ten sample questions plus your own. Heavy use on paid models costs money, and the app warns you.
 
 ## Install it
 
-Open the app in Chrome, Edge or Samsung Internet and choose **Install app**. On iPhone or iPad, use Safari, then **Share** and **Add to Home Screen**. Source: [GitHub](https://github.com/thomascherickal/referral-ledger).
+Choose **Install app** in Chrome, Edge or Samsung Internet, or **Share**, then **Add to Home Screen** in Safari on iPhone and iPad. Source: [GitHub](https://github.com/thomascherickal/referral-ledger).

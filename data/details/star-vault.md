@@ -2,7 +2,7 @@
 
 ## What it is
 
-**STAR Vault** keeps your interview stories in STAR format (Situation, Task, Action, Result) and helps you rehearse them against the clock. It goes with Chapter 8 of *RECRUITED*, where you prepare five proof stories and say each one aloud in under two minutes.
+**STAR Vault** keeps your interview stories in STAR format (Situation, Task, Action, Result) and helps you rehearse them. It goes with Chapter 8 of *RECRUITED*, where you prepare five proof stories and say each one aloud in under two minutes.
 
 ## Key features
 
@@ -15,20 +15,21 @@
 
 ## How to use it
 
+The **Explanation** tab opens first: what the app does, how to use it, and a read-only preview of a fifth of the sample data.
+
 1. Write a story and fill in each STAR part.
 2. Add a number to the result until the check turns green.
 3. Pin your five strongest stories in **My Five**.
 4. Open **Questions** and pick a story for each one.
-5. Rehearse with the timer until every story fits in two minutes.
 
 ## Privacy and offline use
 
-No sign-in, no tracking. Your stories are never sent anywhere. Your data stays in your browser, with JSON export and import. One button removes or restores the rich sample data. It works offline once loaded.
+No sign-in, no tracking. Your stories are never sent anywhere. Your data stays in your browser, with JSON export and import, and the app works offline once loaded. One button removes or restores the rich sample data.
 
 ## The AI assistant
 
-An optional sidebar assistant uses *your own OpenRouter API key*, and only what you ask it leaves the device. It offers free models by default, a model picker, **Explain the error** and **Fix the error** buttons, and ten sample questions plus your own saved ones. Heavy use on paid models costs money, and the app warns you.
+The **AI** button opens an optional assistant on *your own OpenRouter API key*, set in **AI settings**. Only your questions leave the device. It has free models by default, a model picker, **Explain the error** and **Fix the error** buttons, and ten sample questions plus your own. Heavy use on paid models costs money, and the app warns you.
 
 ## Install it
 
-Open the app in Chrome, Edge or Samsung Internet and choose **Install app**. On iPhone or iPad, use Safari, then **Share** and **Add to Home Screen**. Source: [GitHub](https://github.com/thomascherickal/star-vault).
+Choose **Install app** in Chrome, Edge or Samsung Internet, or **Share**, then **Add to Home Screen** in Safari on iPhone and iPad. Source: [GitHub](https://github.com/thomascherickal/star-vault).

@@ -32,7 +32,7 @@ Every progressive web app by Thomas Cherickal in one place, at **https://thomasc
 
 Every icon is a glass scene drawn for its app, so no two look alike.
 
-The ten **RECRUITED companions** (STAR Vault to Counter Coach) go with Thomas Cherickal's book *RECRUITED: The Inbound Recruiter Blueprint*. Each is free, MIT licensed and fully offline, keeps its data in the browser with JSON export and import, ships with sample data you can remove and restore, offers six colour themes with their own layouts, and has an optional AI assistant that uses only your own OpenRouter API key.
+The ten **RECRUITED companions** (STAR Vault to Counter Coach) go with Thomas Cherickal's book *RECRUITED: The Inbound Recruiter Blueprint*. Each is free, MIT licensed and fully offline, keeps its data in the browser with JSON export and import, ships with sample data you can remove and restore, opens on an Explanation tab with a read-only preview of a fifth of that data, offers six colour themes with their own layouts, and has an optional AI assistant that uses only your own OpenRouter API key.
 
 ```mermaid
 flowchart LR

@@ -33,9 +33,9 @@ _Updated 2026-12-30_
 | CSS | 9 | 1250 |
 | HTML | 2 | 130 |
 | JSON and manifests | 8 | 530 |
-| Markdown | 28 | 1227 |
+| Markdown | 28 | 1242 |
 | YAML (CI) | 4 | 120 |
-| **Total** | **147** | **7403** |
+| **Total** | **147** | **7418** |
 <!-- lines:end -->
 
 ## Coverage

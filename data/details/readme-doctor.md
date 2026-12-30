@@ -2,7 +2,7 @@
 
 ## What it is
 
-**README Doctor** scores a portfolio README against 24 rules and shows exactly what to fix. It goes with Chapter 5 of *RECRUITED*. It reads text only, so it cannot tell whether a link works, whether the code runs or whether a claim is true.
+**README Doctor** scores a portfolio README against 24 rules and shows exactly what to fix. It goes with Chapter 5 of *RECRUITED*. It reads text only, so it cannot check links, code or claims.
 
 ## Key features
 
@@ -15,20 +15,21 @@
 
 ## How to use it
 
+The **Explanation** tab opens first: what the app does, how to use it, and a read-only preview of a fifth of the sample data.
+
 1. Paste your README, or open a .md file.
 2. Read the score and the list of fixes.
 3. Work through the fixes from the top, since they are worth the most.
 4. Use **Template** to start a fresh README if needed.
-5. Pin the project in **My Three** and check again after each edit.
 
 ## Privacy and offline use
 
-No sign-in, no tracking. Your README is never uploaded. Your data stays in your browser, with JSON export and import. One button removes or restores the rich sample data. It works offline once loaded.
+No sign-in, no tracking. Your README is never uploaded. Your data stays in your browser, with JSON export and import, and the app works offline once loaded. One button removes or restores the rich sample data.
 
 ## The AI assistant
 
-An optional sidebar assistant uses *your own OpenRouter API key*, and only what you ask it leaves the device. It offers free models by default, a model picker, **Explain the error** and **Fix the error** buttons, and ten sample questions plus your own saved ones. Heavy use on paid models costs money, and the app warns you.
+The **AI** button opens an optional assistant on *your own OpenRouter API key*, set in **AI settings**. Only your questions leave the device. It has free models by default, a model picker, **Explain the error** and **Fix the error** buttons, and ten sample questions plus your own. Heavy use on paid models costs money, and the app warns you.
 
 ## Install it
 
-Open the app in Chrome, Edge or Samsung Internet and choose **Install app**. On iPhone or iPad, use Safari, then **Share** and **Add to Home Screen**. Source: [GitHub](https://github.com/thomascherickal/readme-doctor).
+Choose **Install app** in Chrome, Edge or Samsung Internet, or **Share**, then **Add to Home Screen** in Safari on iPhone and iPad. Source: [GitHub](https://github.com/thomascherickal/readme-doctor).

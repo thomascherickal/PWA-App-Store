@@ -178,12 +178,12 @@
       "screenshots": [
         {
           "src": "screenshots/star-vault/desktop.webp",
-          "alt": "STAR Vault's Stories screen in the Dark look, with the sample-data banner, a search box with tag and requirement filters, and three sample story cards (The slow build, The midnight outage, Helping a new joiner) showing speaking times and whether each result has a number.",
+          "alt": "STAR Vault's Stories tab in the Professional look, with the AI, theme and About buttons in the header, a side menu from Explanation to AI settings, the search and filter panel, and 30 of 30 sample stories listed with speaking times, number checks and Practise buttons.",
           "form": "wide"
         },
         {
           "src": "screenshots/star-vault/mobile.webp",
-          "alt": "STAR Vault on a phone in the Dark look, showing the Stories tab with the Remove sample data and New story buttons, the search and filter panel, and the first story card, The slow build.",
+          "alt": "STAR Vault on a phone in the Professional look, showing the AI button, the Explanation and Stories tabs, the Remove sample data and New story buttons, the search panel and 30 of 30 stories, starting with The slow build.",
           "form": "narrow"
         }
       ]
@@ -205,12 +205,12 @@
       "screenshots": [
         {
           "src": "screenshots/pipeline-board/desktop.webp",
-          "alt": "Pipeline Board's Today screen in the Dark look, asking What do I need to do today? with counters for 1 overdue, 1 due today, 2 gone quiet and 1 with no next step, above an overdue follow-up for a Backend Engineer role at Northwind Labs with Done, Move to tomorrow, Open and .ics buttons.",
+          "alt": "Pipeline Board's Today tab in the Professional look, with the AI button and tabs from Explanation to AI settings, counters for 5 overdue, 10 due today, 11 gone quiet and 10 with no next step, and overdue follow-ups for Lacewing Bio and Ember Grid with Done, Move to tomorrow, Open and .ics buttons.",
           "form": "wide"
         },
         {
           "src": "screenshots/pipeline-board/mobile.webp",
-          "alt": "Pipeline Board on a phone in the Dark look, showing the Today screen's four task counters and an overdue Northwind Labs card with Done, Move to tomorrow, Open and .ics buttons.",
+          "alt": "Pipeline Board on a phone in the Professional look, showing the AI button, the Today tab's counters (5 overdue, 10 due today, 11 gone quiet, 10 no next step) and an overdue Lacewing Bio follow-up with its action buttons.",
           "form": "narrow"
         }
       ]
@@ -232,12 +232,12 @@
       "screenshots": [
         {
           "src": "screenshots/vest-view/desktop.webp",
-          "alt": "Vest View's Offers screen in the Dark look, with two sample offers, Offer A and Offer B in USD, each drawn as a five-year stacked bar chart of base, bonus, sign-on, equity and benefits with a dashed line for the cautious total.",
+          "alt": "Vest View's Offers tab in the Professional look, with the AI button and tabs from Explanation to AI settings, and three sample offers (Offer A, Offer B and Kestrel Health, Platform Engineer) each drawn as a five-year stacked bar chart with year 1, four-year face and cautious totals.",
           "form": "wide"
         },
         {
           "src": "screenshots/vest-view/mobile.webp",
-          "alt": "Vest View on a phone in the Dark look, showing Offer A's five-year stacked bar chart with its legend, and totals of 142,000.00 for year 1 and 528,198.97 over four years at face value.",
+          "alt": "Vest View on a phone in the Professional look, showing the AI button, the Offers tab and Offer A's five-year stacked bar chart, with 142,000.00 in year 1, 528,198.97 over four years at face value and 504,198.97 cautious.",
           "form": "narrow"
         }
       ]
@@ -259,12 +259,12 @@
       "screenshots": [
         {
           "src": "screenshots/gap-drill/desktop.webp",
-          "alt": "Gap Drill's Drill screen in the Dark look, with 15 cards ready, a Start button that stops at ten minutes, and a suggestion to drill SQL next because it appears in 14 of 20 postings and is rated 1 of 4.",
+          "alt": "Gap Drill's Drill tab in the Professional look, with the AI button and tabs from Explanation to AI settings, 48 cards ready, a Start button that stops at ten minutes, and a suggestion to drill SQL next (14 of 20 postings, rated 1 of 4).",
           "form": "wide"
         },
         {
           "src": "screenshots/gap-drill/mobile.webp",
-          "alt": "Gap Drill on a phone in the Dark look, showing the Drill tab with 15 cards ready, the Start button and the suggestion to drill SQL next.",
+          "alt": "Gap Drill on a phone in the Professional look, showing the AI button, the Drill tab with 48 cards ready, a wide Start button and the suggestion to drill SQL next.",
           "form": "narrow"
         }
       ]
@@ -286,12 +286,12 @@
       "screenshots": [
         {
           "src": "screenshots/keyword-match/desktop.webp",
-          "alt": "Keyword Match's Compare screen in the Dark look, with a sample job description asking for Python, SQL, Kubernetes, AWS, CI/CD and Terraform beside a sample resume, each with an option to open a text file instead.",
+          "alt": "Keyword Match's Compare tab in the Professional look, with the AI button, a side menu from Explanation to AI settings, a sample job description asking for Python, SQL, Kubernetes, AWS, CI/CD and Terraform beside a sample resume, and a Remember my resume on this device option.",
           "form": "wide"
         },
         {
           "src": "screenshots/keyword-match/mobile.webp",
-          "alt": "Keyword Match on a phone in the Dark look, showing the Compare tab with the sample job description in its text box above the option to open a text file.",
+          "alt": "Keyword Match on a phone in the Professional look, showing the AI button, the Compare tab and the sample job description above the option to open a text file.",
           "form": "narrow"
         }
       ]
@@ -313,12 +313,12 @@
       "screenshots": [
         {
           "src": "screenshots/sprint-week/desktop.webp",
-          "alt": "Sprint Week's Today screen in the Dark look, with today's one thing (Send the draft to Sam), a focus panel set to Rewrite the headline and About section with Start 25 minutes and Rest 5 minutes buttons, and the one-minute check-in form.",
+          "alt": "Sprint Week's Today tab in the Professional look, with the AI button and tabs from Explanation to AI settings, today's one thing (Send the draft to Sam), a focus panel with Start 25 minutes and Rest 5 minutes buttons, and the one-minute check-in form.",
           "form": "wide"
         },
         {
           "src": "screenshots/sprint-week/mobile.webp",
-          "alt": "Sprint Week on a phone in the Dark look, showing the Today tab with the one thing for today, the focus panel and its Start 25 minutes and Rest 5 minutes buttons, and the start of the check-in.",
+          "alt": "Sprint Week on a phone in the Professional look, showing the AI button, the Today tab with the one thing for today, the focus panel and its Start 25 minutes and Rest 5 minutes buttons.",
           "form": "narrow"
         }
       ]
@@ -340,12 +340,12 @@
       "screenshots": [
         {
           "src": "screenshots/readme-doctor/desktop.webp",
-          "alt": "README Doctor's Check screen in the Dark look, with a sample Receipt Sorter README in the Markdown box, a score of 69 out of 100 marked Needs work, and a list of fixes headed by A link to a live demo or video (+4).",
+          "alt": "README Doctor's Check tab in the Professional look, with the AI button and tabs from Explanation to AI settings, a sample Receipt Sorter README, a score of 69 out of 100 marked Needs work, and fixes headed by A link to a live demo or video (+4) and At least one image that is not a badge (+4).",
           "form": "wide"
         },
         {
           "src": "screenshots/readme-doctor/mobile.webp",
-          "alt": "README Doctor on a phone in the Dark look, showing the Check tab with the sample README, the option to open a .md file, and the Weak example and Strong example buttons.",
+          "alt": "README Doctor on a phone in the Professional look, showing the AI button, the Check tab with the sample README, the option to open a .md file, and the Weak example and Strong example buttons.",
           "form": "narrow"
         }
       ]
@@ -367,12 +367,12 @@
       "screenshots": [
         {
           "src": "screenshots/referral-ledger/desktop.webp",
-          "alt": "Referral Ledger's This Week screen in the Dark look, with a reminder to say thank you to Sam Okafor, progress bars for 1 of 5 warm messages and 1 of 2 asks, and a follow-up due with Priya Nair.",
+          "alt": "Referral Ledger's This Week tab in the Professional look, with the AI button, a side menu from Explanation to AI settings, a thank-you owed to Sam Okafor, 2 of 5 warm messages and 2 of 2 asks, a follow-up with Priya Nair, and Lee Park suggested as who to write to next.",
           "form": "wide"
         },
         {
           "src": "screenshots/referral-ledger/mobile.webp",
-          "alt": "Referral Ledger on a phone in the Dark look, showing the This Week tab with the thanks owed to Sam Okafor, a Log thanks button and the 1 of 5 warm messages counter.",
+          "alt": "Referral Ledger on a phone in the Professional look, showing the AI button, the This Week tab with the thanks owed to Sam Okafor, and counters for 2 of 5 warm messages and 2 of 2 asks.",
           "form": "narrow"
         }
       ]
@@ -394,12 +394,12 @@
       "screenshots": [
         {
           "src": "screenshots/rejection-retro/desktop.webp",
-          "alt": "Rejection Retro's Log it screen in the Dark look, with a short form for the company, the stage where it ended, the main cause and how you know, under the note that company, stage and cause are enough.",
+          "alt": "Rejection Retro's Log tab in the Professional look, with the AI button and tabs from Explanation to AI settings, and the Log it form for company, stage where it ended, main cause and how you know, under the note that company, stage and cause are enough.",
           "form": "wide"
         },
         {
           "src": "screenshots/rejection-retro/mobile.webp",
-          "alt": "Rejection Retro on a phone in the Dark look, showing the Log tab with the sample-data banner and the Log it form for company, stage, cause and how you know.",
+          "alt": "Rejection Retro on a phone in the Professional look, showing the AI button, the Log tab and the Log it form for company, stage, cause and how you know.",
           "form": "narrow"
         }
       ]
@@ -421,12 +421,12 @@
       "screenshots": [
         {
           "src": "screenshots/counter-coach/desktop.webp",
-          "alt": "Counter Coach's Your numbers screen in the Dark look, with the sample offer from Example Labs for a Data engineer, the recruiter's first name Priya, and a range of 100,000 to 120,000 with the anchor left blank at USD 115,000.",
+          "alt": "Counter Coach's Numbers tab in the Professional look, with the AI button, a side menu from Explanation to AI settings, the sample offer from Example Labs for a Data engineer at 105,000 USD a year, a band of 100,000 to 120,000, the anchor left blank at USD 115,000 and a private walk-away figure of 102,000.",
           "form": "wide"
         },
         {
           "src": "screenshots/counter-coach/mobile.webp",
-          "alt": "Counter Coach on a phone in the Dark look, showing the Numbers tab with the sample offer's company, role, recruiter's first name and USD currency.",
+          "alt": "Counter Coach on a phone in the Professional look, showing the AI button, the Numbers tab and the sample offer's company, role, recruiter's first name, USD currency and yearly salary period.",
           "form": "narrow"
         }
       ]

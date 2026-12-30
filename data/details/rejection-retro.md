@@ -2,7 +2,7 @@
 
 ## What it is
 
-**Rejection Retro** turns rejections into something useful. Log each one by stage and cause, find the pattern, and keep a short list of what to fix this week. It goes with Chapter 10 of *RECRUITED*.
+**Rejection Retro** makes rejections useful. Log each one by stage and cause, find the pattern, and keep a short list of what to fix this week. It goes with Chapter 10 of *RECRUITED*.
 
 ## Key features
 
@@ -15,20 +15,21 @@
 
 ## How to use it
 
+The **Explanation** tab opens first: what the app does, how to use it, and a read-only preview of a fifth of the sample data.
+
 1. Log a rejection as soon as it arrives.
 2. Say how you know the cause: your guess or what you were told.
 3. Open **Pattern** to see what keeps coming up.
 4. Pick one fix for this week and mark it done.
-5. Ask for feedback when it could help.
 
 ## Privacy and offline use
 
-No sign-in, no tracking. Your entries are never sent anywhere. Your data stays in your browser, with JSON export and import. One button removes or restores the rich sample data. It works offline once loaded.
+No sign-in, no tracking. Your entries are never sent anywhere. Your data stays in your browser, with JSON export and import, and the app works offline once loaded. One button removes or restores the rich sample data.
 
 ## The AI assistant
 
-An optional sidebar assistant uses *your own OpenRouter API key*, and only what you ask it leaves the device. It offers free models by default, a model picker, **Explain the error** and **Fix the error** buttons, and ten sample questions plus your own saved ones. Heavy use on paid models costs money, and the app warns you.
+The **AI** button opens an optional assistant on *your own OpenRouter API key*, set in **AI settings**. Only your questions leave the device. It has free models by default, a model picker, **Explain the error** and **Fix the error** buttons, and ten sample questions plus your own. Heavy use on paid models costs money, and the app warns you.
 
 ## Install it
 
-Open the app in Chrome, Edge or Samsung Internet and choose **Install app**. On iPhone or iPad, use Safari, then **Share** and **Add to Home Screen**. Source: [GitHub](https://github.com/thomascherickal/rejection-retro).
+Choose **Install app** in Chrome, Edge or Samsung Internet, or **Share**, then **Add to Home Screen** in Safari on iPhone and iPad. Source: [GitHub](https://github.com/thomascherickal/rejection-retro).
