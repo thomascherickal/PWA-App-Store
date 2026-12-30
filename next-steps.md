@@ -32,7 +32,7 @@ flowchart LR
 - Switch the repo to public (or keep a paid plan) so GitHub Pages can serve it, then enable Pages with "GitHub Actions" as the source.
 - Turn the five web apps into installable PWAs by adding a manifest and service worker to each repo, then flip `pwa` to `true`.
 - Add screenshots for the other apps (Uriel, the Custom Newsletter Creator and the ten RECRUITED companions have them).
-- Keep the RECRUITED companions' screenshots and alt text in step with each app (refreshed 2026-12-30 for the Professional look, AI button and Explanation tab).
+- Keep the RECRUITED companions' screenshots and alt text in step with each app (last refreshed 2026-12-30 for the Sample Data tab and the always-open AI assistant).
 - Optionally link the store from the main site at thomascherickal.github.io.
 - Check the launch splash runs smoothly on a low-end phone.
 

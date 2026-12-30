@@ -15,7 +15,7 @@
 
 ## How to use it
 
-The **Explanation** tab opens first: what the app does, how to use it, and a read-only preview of a fifth of the sample data.
+The **Explanation** tab opens first, with a read-only preview of a fifth of the sample data.
 
 1. Write a story and fill in each STAR part.
 2. Add a number to the result until the check turns green.
@@ -24,12 +24,12 @@ The **Explanation** tab opens first: what the app does, how to use it, and a rea
 
 ## Privacy and offline use
 
-No sign-in, no tracking. Your stories are never sent anywhere. Your data stays in your browser, with JSON export and import, and the app works offline once loaded. One button removes or restores the rich sample data.
+No sign-in, no tracking. Your data stays in your browser, with JSON export and import, and it works offline once loaded. One button removes or restores the rich sample data, and the **Sample Data** tab lists every entry by category with **Add all sample data**.
 
 ## The AI assistant
 
-The **AI** button opens an optional assistant on *your own OpenRouter API key*, set in **AI settings**. Only your questions leave the device. It has free models by default, a model picker, **Explain the error** and **Fix the error** buttons, and ten sample questions plus your own. Heavy use on paid models costs money, and the app warns you.
+An optional assistant stays open beside the page (below it on phones) and uses *your own OpenRouter API key*, set in **AI settings**. Only your questions leave the device. It has free models by default, a model picker, **Explain the error** and **Fix the error** buttons, and ten sample questions plus your own. Heavy use on paid models costs money, and the app warns you.
 
 ## Install it
 
-Choose **Install app** in Chrome, Edge or Samsung Internet, or **Share**, then **Add to Home Screen** in Safari on iPhone and iPad. Source: [GitHub](https://github.com/thomascherickal/star-vault).
+Choose **Install app** in Chrome or Edge, or **Share**, then **Add to Home Screen** on iPhone and iPad. Source: [GitHub](https://github.com/thomascherickal/star-vault).

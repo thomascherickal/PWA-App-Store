@@ -178,7 +178,7 @@
       "screenshots": [
         {
           "src": "screenshots/star-vault/desktop.webp",
-          "alt": "STAR Vault's Stories tab in the Professional look, with the AI, theme and About buttons in the header, a side menu from Explanation to AI settings, the search and filter panel, and 30 of 30 sample stories listed with speaking times, number checks and Practise buttons.",
+          "alt": "STAR Vault's Stories tab in the Professional look, with the AI, theme and About buttons, a side menu from Explanation through Sample Data and Your data to AI settings, 30 of 30 sample stories with speaking times, number checks and Practise buttons, and the AI assistant docked on the right with its model picker, Explain the error and Fix the error buttons and a question box.",
           "form": "wide"
         },
         {
@@ -205,7 +205,7 @@
       "screenshots": [
         {
           "src": "screenshots/pipeline-board/desktop.webp",
-          "alt": "Pipeline Board's Today tab in the Professional look, with the AI button and tabs from Explanation to AI settings, counters for 5 overdue, 10 due today, 11 gone quiet and 10 with no next step, and overdue follow-ups for Lacewing Bio and Ember Grid with Done, Move to tomorrow, Open and .ics buttons.",
+          "alt": "Pipeline Board's Today tab in the Professional look, with tabs from Explanation through Sample Data and Your data to AI settings, counters for 5 overdue, 10 due today, 11 gone quiet and 10 with no next step, overdue follow-ups for Lacewing Bio and Ember Grid, and the AI assistant docked on the right with its model picker, Explain the error and Fix the error buttons and a question box.",
           "form": "wide"
         },
         {
@@ -232,7 +232,7 @@
       "screenshots": [
         {
           "src": "screenshots/vest-view/desktop.webp",
-          "alt": "Vest View's Offers tab in the Professional look, with the AI button and tabs from Explanation to AI settings, and three sample offers (Offer A, Offer B and Kestrel Health, Platform Engineer) each drawn as a five-year stacked bar chart with year 1, four-year face and cautious totals.",
+          "alt": "Vest View's Offers tab in the Professional look, with tabs from Explanation through Sample Data and Your data to AI settings, Offer A and Offer B as five-year stacked bar charts with year 1, four-year face and cautious totals, and the AI assistant docked on the right with its model picker, Explain the error and Fix the error buttons and a question box.",
           "form": "wide"
         },
         {
@@ -259,12 +259,12 @@
       "screenshots": [
         {
           "src": "screenshots/gap-drill/desktop.webp",
-          "alt": "Gap Drill's Drill tab in the Professional look, with the AI button and tabs from Explanation to AI settings, 48 cards ready, a Start button that stops at ten minutes, and a suggestion to drill SQL next (14 of 20 postings, rated 1 of 4).",
+          "alt": "Gap Drill's Drill tab in the Professional look, with tabs from Explanation through Sample Data and Your data to AI settings, 48 cards ready with a Start button, a suggestion to drill SQL next (14 of 20 postings, rated 1 of 4), and the AI assistant docked on the right with its model picker, Explain the error and Fix the error buttons and a question box.",
           "form": "wide"
         },
         {
           "src": "screenshots/gap-drill/mobile.webp",
-          "alt": "Gap Drill on a phone in the Professional look, showing the AI button, the Drill tab with 48 cards ready, a wide Start button and the suggestion to drill SQL next.",
+          "alt": "Gap Drill on a phone in the Professional look, showing the AI button, the Drill tab with 48 cards ready, a wide Start button, the suggestion to drill SQL next, and the top of the AI assistant panel below the page with its model picker.",
           "form": "narrow"
         }
       ]
@@ -286,7 +286,7 @@
       "screenshots": [
         {
           "src": "screenshots/keyword-match/desktop.webp",
-          "alt": "Keyword Match's Compare tab in the Professional look, with the AI button, a side menu from Explanation to AI settings, a sample job description asking for Python, SQL, Kubernetes, AWS, CI/CD and Terraform beside a sample resume, and a Remember my resume on this device option.",
+          "alt": "Keyword Match's Compare tab in the Professional look, with a side menu from Explanation through Sample Data and Your data to AI settings, a sample job description asking for Python, SQL, Kubernetes, AWS, CI/CD and Terraform above the sample resume, and the AI assistant docked on the right with its model picker, Explain the error and Fix the error buttons and a question box.",
           "form": "wide"
         },
         {
@@ -313,7 +313,7 @@
       "screenshots": [
         {
           "src": "screenshots/sprint-week/desktop.webp",
-          "alt": "Sprint Week's Today tab in the Professional look, with the AI button and tabs from Explanation to AI settings, today's one thing (Send the draft to Sam), a focus panel with Start 25 minutes and Rest 5 minutes buttons, and the one-minute check-in form.",
+          "alt": "Sprint Week's Today tab in the Professional look, with tabs from Explanation through Sample Data and Your data to AI settings, today's one thing (Send the draft to Sam), a focus panel with Start 25 minutes and Rest 5 minutes buttons, the one-minute check-in, and the AI assistant docked on the right with its model picker, Explain the error and Fix the error buttons and a question box.",
           "form": "wide"
         },
         {
@@ -340,7 +340,7 @@
       "screenshots": [
         {
           "src": "screenshots/readme-doctor/desktop.webp",
-          "alt": "README Doctor's Check tab in the Professional look, with the AI button and tabs from Explanation to AI settings, a sample Receipt Sorter README, a score of 69 out of 100 marked Needs work, and fixes headed by A link to a live demo or video (+4) and At least one image that is not a badge (+4).",
+          "alt": "README Doctor's Check tab in the Professional look, with tabs from Explanation through Sample Data and Your data to AI settings, a sample Receipt Sorter README scored 69 out of 100 (Needs work) with fixes headed by A link to a live demo or video (+4), and the AI assistant docked on the right with its model picker, Explain the error and Fix the error buttons and a question box.",
           "form": "wide"
         },
         {
@@ -367,7 +367,7 @@
       "screenshots": [
         {
           "src": "screenshots/referral-ledger/desktop.webp",
-          "alt": "Referral Ledger's This Week tab in the Professional look, with the AI button, a side menu from Explanation to AI settings, a thank-you owed to Sam Okafor, 2 of 5 warm messages and 2 of 2 asks, a follow-up with Priya Nair, and Lee Park suggested as who to write to next.",
+          "alt": "Referral Ledger's This Week tab in the Professional look, with a side menu from Explanation through Sample Data and Your data to AI settings, a thank-you owed to Sam Okafor, 2 of 5 warm messages and 2 of 2 asks, a follow-up with Priya Nair and Lee Park next to write to, and the AI assistant docked on the right with its model picker, Explain the error and Fix the error buttons and a question box.",
           "form": "wide"
         },
         {
@@ -394,7 +394,7 @@
       "screenshots": [
         {
           "src": "screenshots/rejection-retro/desktop.webp",
-          "alt": "Rejection Retro's Log tab in the Professional look, with the AI button and tabs from Explanation to AI settings, and the Log it form for company, stage where it ended, main cause and how you know, under the note that company, stage and cause are enough.",
+          "alt": "Rejection Retro's Log tab in the Professional look, with tabs from Explanation through Sample Data and Your data to AI settings, the Log it form for company, stage, main cause and how you know, and the AI assistant docked on the right with its model picker, Explain the error and Fix the error buttons and a question box.",
           "form": "wide"
         },
         {
@@ -421,7 +421,7 @@
       "screenshots": [
         {
           "src": "screenshots/counter-coach/desktop.webp",
-          "alt": "Counter Coach's Numbers tab in the Professional look, with the AI button, a side menu from Explanation to AI settings, the sample offer from Example Labs for a Data engineer at 105,000 USD a year, a band of 100,000 to 120,000, the anchor left blank at USD 115,000 and a private walk-away figure of 102,000.",
+          "alt": "Counter Coach's Numbers tab in the Professional look, with a side menu from Explanation through Sample Data and Your data to AI settings, the sample offer from Example Labs for a Data engineer at 105,000 USD a year, and the AI assistant docked on the right with its model picker, Explain the error and Fix the error buttons and a question box.",
           "form": "wide"
         },
         {
