@@ -19,11 +19,11 @@ export function favoriteButton(app, isFavorite, onToggle) {
 }
 
 /** One app card in the grid. */
-export function appCard(app, ctx) {
+export function appCard(app, ctx, eager = false) {
   return h(
     'article',
     { class: 'card app-card', dataset: { slug: app.slug } },
-    h('div', { class: 'app-card__head' }, appIcon(app), favoriteButton(app, ctx.state.isFavorite(app.slug), ctx.state.toggleFavorite)),
+    h('div', { class: 'app-card__head' }, appIcon(app, 56, eager), favoriteButton(app, ctx.state.isFavorite(app.slug), ctx.state.toggleFavorite)),
     h('h3', { class: 'app-card__name' }, h('a', { href: appHref(app.slug), text: app.name })),
     h('p', { class: 'app-card__tagline', text: app.tagline }),
     h('p', { class: 'app-card__summary', text: app.summary ?? app.description }),

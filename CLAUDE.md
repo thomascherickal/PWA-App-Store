@@ -23,11 +23,11 @@ Rules for every coding agent and contributor on the PWA App Store.
 
 ## Documentation
 
-Keep these current after every commit: `README.md`, `next-steps.md`, `metrics.md`, `test-time-report.md`, `system-profile.md`. Markdown file names are lowercase kebab-case, except `README.md`, `AGENTS.md`, `CLAUDE.md` and `GEMINI.md`. Every doc has one coloured Mermaid diagram per 200 words (`npm run check:docs`).
+Keep these current after every commit: `README.md`, `next-steps.md`, `metrics.md`, `test-time-report.md`, `system-profile.md`. Markdown file names are lowercase kebab-case, except `README.md`, `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` and `COMMERCIAL-LICENSE.md`. Every doc has one coloured Mermaid diagram per 200 words (`npm run check:docs`).
 
 ## License
 
-MIT, © Thomas Cherickal.
+Dual-licensed under SSPL v1 / Commercial (`LICENSE` and `COMMERCIAL-LICENSE.md`), © Thomas Cherickal.
 
 ## Automation
 

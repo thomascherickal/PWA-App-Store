@@ -4,12 +4,14 @@
   "private": true,
   "type": "module",
   "description": "One installable store for all of Thomas Cherickal's PWAs, hosted on GitHub Pages.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "Thomas Cherickal",
   "engines": {
     "node": ">=20"
   },
   "scripts": {
+    "start": "node scripts/launch.mjs",
+    "launch": "node scripts/launch.mjs",
     "serve": "node scripts/serve.mjs",
     "test": "vitest run",
     "test:coverage": "vitest run --coverage",

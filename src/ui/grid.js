@@ -15,7 +15,7 @@ export function appGrid(apps, ctx) {
   return h(
     'div',
     { class: 'grid', role: 'list' },
-    apps.map((app) => h('div', { role: 'listitem' }, appCard(app, ctx))),
+    apps.map((app, i) => h('div', { role: 'listitem' }, appCard(app, ctx, i < 4))),
   );
 }
 
@@ -34,7 +34,7 @@ export function recentRow(all, ctx) {
       'div',
       { class: 'recent__row' },
       apps.map((app) =>
-        external(app.url, h('span', { class: 'recent__item' }, appIcon(app, 32), app.name), {
+        external(app.url, h('span', { class: 'recent__item' }, appIcon(app, 32, true), app.name), {
           class: 'recent__link',
           onclick: () => ctx.state.markOpened(app.slug),
         }),

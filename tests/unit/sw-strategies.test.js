@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { networkFirst, staleWhileRevalidate, route } from '../../src/sw-core.js';
+import { staleWhileRevalidate, route } from '../../src/sw-core.js';
 
 const fakeCaches = () => {
   const stores = new Map();
@@ -23,31 +23,12 @@ const ok = (body = 'fresh') => ({
 });
 
 describe('service worker strategies', () => {
-  it('routes only same-origin GETs, data network-first', () => {
+  it('routes every same-origin GET to stale-while-revalidate', () => {
     const req = (url, method = 'GET') => ({ url, method });
-    expect(route(req('https://a.io/s/data/apps.json'), 'https://a.io')).toBe('network');
+    expect(route(req('https://a.io/s/data/apps.json'), 'https://a.io')).toBe('cache');
     expect(route(req('https://a.io/s/index.html'), 'https://a.io')).toBe('cache');
     expect(route(req('https://b.io/x'), 'https://a.io')).toBeNull();
     expect(route(req('https://a.io/x', 'POST'), 'https://a.io')).toBeNull();
-  });
-  it('networkFirst caches fresh copies and falls back offline', async () => {
-    const caches = fakeCaches();
-    expect((await networkFirst('u', caches, async () => ok())).body).toBe('fresh');
-    expect(
-      (
-        await networkFirst('u', caches, async () => {
-          throw new Error('offline');
-        })
-      ).body,
-    ).toBe('fresh');
-    expect((await networkFirst('v', caches, async () => ({ ok: false }))).ok).toBe(false);
-    expect(
-      (
-        await networkFirst('w', caches, async () => {
-          throw new Error('offline');
-        })
-      ).type,
-    ).toBe('error');
   });
   it('staleWhileRevalidate serves cache, refreshes, and survives offline', async () => {
     const caches = fakeCaches();

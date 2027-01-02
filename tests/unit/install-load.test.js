@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { detectPlatform, installSteps, installUrl, PLATFORM_LABELS } from '../../src/install-steps.js';
-import { fetchJson, loadCatalog, loadHealth } from '../../src/data/load.js';
+import { fetchJson, loadCatalog, loadHealth, readCachedCatalog, writeCachedCatalog } from '../../src/data/load.js';
+import { createStorage } from '../../src/storage.js';
 import { app, fakeFetch } from '../helpers/fixtures.js';
 
 describe('detectPlatform', () => {
@@ -59,5 +60,16 @@ describe('loading', () => {
     expect(await loadHealth()).toEqual({});
     expect(await fetchJson('data/apps.json', null)).not.toBeNull();
     delete globalThis.fetch;
+  });
+  it('reads and writes a validated catalog cache, ignoring empty or bad snapshots', () => {
+    const mem = new Map();
+    const storage = createStorage({ getItem: (k) => mem.get(k) ?? null, setItem: (k, v) => mem.set(k, v) });
+    expect(readCachedCatalog(storage)).toBeNull();
+    writeCachedCatalog(storage, []);
+    expect(mem.size).toBe(0);
+    storage.set('catalog', [app({ slug: 'bad slug', repo: 'x' })]);
+    expect(readCachedCatalog(storage)).toBeNull();
+    writeCachedCatalog(storage, [app()]);
+    expect(readCachedCatalog(storage).map((a) => a.slug)).toEqual(['demo-app']);
   });
 });

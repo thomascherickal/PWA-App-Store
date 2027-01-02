@@ -32,4 +32,4 @@ In Chrome or Edge, click the install icon in the address bar. On Android, use Ch
 
 ## License
 
-Free and open source under the [MIT License](https://github.com/thomascherickal/Budget-Tracker/blob/HEAD/LICENSE).
+Dual-licensed under [SSPL v1](https://github.com/thomascherickal/Budget-Tracker/blob/HEAD/LICENSE) and a Commercial License.

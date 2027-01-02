@@ -22,20 +22,20 @@ flowchart LR
 ## Lines of code
 
 <!-- lines:start -->
-_Updated 2026-12-30_
+_Updated 2027-01-02_
 
 | Group | Files | Lines |
 | --- | --- | --- |
 | Tests: E2E (Playwright) | 7 | 220 |
-| Tests: unit, integration, smoke, security, performance | 36 | 2114 |
-| JavaScript: app (src) | 32 | 1170 |
-| JavaScript: tooling (scripts, config) | 21 | 642 |
+| Tests: unit, integration, smoke, security, performance | 37 | 2194 |
+| JavaScript: app (src) | 32 | 1197 |
+| JavaScript: tooling (scripts, config) | 22 | 682 |
 | CSS | 9 | 1250 |
-| HTML | 2 | 130 |
-| JSON and manifests | 8 | 530 |
-| Markdown | 28 | 1242 |
+| HTML | 2 | 161 |
+| JSON and manifests | 8 | 532 |
+| Markdown | 29 | 1254 |
 | YAML (CI) | 4 | 120 |
-| **Total** | **147** | **7418** |
+| **Total** | **150** | **7610** |
 <!-- lines:end -->
 
 ## Coverage

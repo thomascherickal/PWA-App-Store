@@ -33,4 +33,4 @@ Open the app in Chrome or Edge and use the **Install app** button. On iPhone, ch
 
 ## License
 
-Free and open source under the [MIT License](https://github.com/thomascherickal/custom-newsletter-creator/blob/HEAD/LICENSE).
+Dual-licensed under [SSPL v1](https://github.com/thomascherickal/custom-newsletter-creator/blob/HEAD/LICENSE) and a Commercial License.

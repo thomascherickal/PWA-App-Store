@@ -41,7 +41,7 @@ export function appDetail(app, ctx) {
     h(
       'div',
       { class: 'detail__head' },
-      appIcon(app, 72),
+      appIcon(app, 72, true),
       h('div', {}, h('h2', { id: 'detail-title', text: app.name }), h('p', { class: 'muted', text: app.tagline })),
     ),
     themeChip(ctx.theme, ctx.setTheme),

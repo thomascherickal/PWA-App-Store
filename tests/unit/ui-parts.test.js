@@ -41,6 +41,10 @@ describe('icons', () => {
     const holder = h('div', {}, appIcon(app()));
     const img = holder.querySelector('img');
     expect(img.getAttribute('src')).toContain('icon.png');
+    expect(img.getAttribute('loading')).toBe('lazy');
+    const eager = appIcon(app(), 56, true);
+    expect(eager.getAttribute('loading')).toBe('eager');
+    expect(eager.getAttribute('fetchpriority')).toBe('high');
     img.dispatchEvent(new Event('error'));
     expect(holder.textContent).toBe('DA');
     expect(appIcon(app({ icon: undefined })).textContent).toBe('DA');

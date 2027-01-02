@@ -19,6 +19,37 @@
     <meta name="twitter:card" content="summary" />
     <link rel="canonical" href="https://thomascherickal.github.io/PWA-App-Store/" />
     <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preload" href="data/apps.json" as="fetch" crossorigin="anonymous" />
+    <link rel="preload" href="icons/icon.svg" as="image" />
+    <link rel="modulepreload" href="src/boot.js" />
+    <link rel="modulepreload" href="src/main.js" />
+    <link rel="modulepreload" href="src/app.js" />
+    <link rel="modulepreload" href="src/data/load.js" />
+    <link rel="modulepreload" href="src/data/schema.js" />
+    <link rel="modulepreload" href="src/data/details.js" />
+    <link rel="modulepreload" href="src/dom.js" />
+    <link rel="modulepreload" href="src/install-steps.js" />
+    <link rel="modulepreload" href="src/markdown.js" />
+    <link rel="modulepreload" href="src/markdown/inline.js" />
+    <link rel="modulepreload" href="src/pwa.js" />
+    <link rel="modulepreload" href="src/router.js" />
+    <link rel="modulepreload" href="src/search.js" />
+    <link rel="modulepreload" href="src/shortcuts.js" />
+    <link rel="modulepreload" href="src/splash.js" />
+    <link rel="modulepreload" href="src/state.js" />
+    <link rel="modulepreload" href="src/storage.js" />
+    <link rel="modulepreload" href="src/themes.js" />
+    <link rel="modulepreload" href="src/ui/badges.js" />
+    <link rel="modulepreload" href="src/ui/card.js" />
+    <link rel="modulepreload" href="src/ui/detail.js" />
+    <link rel="modulepreload" href="src/ui/grid.js" />
+    <link rel="modulepreload" href="src/ui/help.js" />
+    <link rel="modulepreload" href="src/ui/icon.js" />
+    <link rel="modulepreload" href="src/ui/screenshots.js" />
+    <link rel="modulepreload" href="src/ui/splash.js" />
+    <link rel="modulepreload" href="src/ui/theme-chip.js" />
+    <link rel="modulepreload" href="src/ui/theme-picker.js" />
+    <link rel="modulepreload" href="src/ui/toolbar.js" />
     <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="icons/icon-192.png" />
     <link rel="alternate" type="application/feed+json" title="New apps (JSON Feed)" href="feed.json" />
@@ -62,7 +93,7 @@
     <div id="detail" hidden></div>
     <footer class="footer muted small">
       <p>Each app lives in its own GitHub repository. Press <kbd>?</kbd> for keyboard shortcuts.</p>
-      <p>© Thomas Cherickal · MIT License · <a href="feed.json">Feed</a></p>
+      <p>© Thomas Cherickal · <a href="LICENSE">SSPL v1</a> / <a href="COMMERCIAL-LICENSE.md">Commercial License</a> · <a href="feed.json">Feed</a></p>
     </footer>
   </body>
 </html>

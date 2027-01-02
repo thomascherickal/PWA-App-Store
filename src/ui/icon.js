@@ -10,10 +10,12 @@ export const initials = (name) =>
     .join('');
 
 /** The app's icon, swapping itself for initials if the image cannot load. */
-export function appIcon(app, size = 56) {
+export function appIcon(app, size = 56, eager = false) {
   const fallback = () => h('span', { class: 'app-icon app-icon--fallback', 'aria-hidden': 'true', text: initials(app.name) });
   if (!app.icon) return fallback();
-  const img = h('img', { class: 'app-icon', src: app.icon, alt: '', width: size, height: size, loading: 'lazy', decoding: 'async' });
+  const attrs = { class: 'app-icon', src: app.icon, alt: '', width: size, height: size, loading: eager ? 'eager' : 'lazy', decoding: 'async' };
+  if (eager) attrs.fetchpriority = 'high';
+  const img = h('img', attrs);
   img.addEventListener('error', () => img.replaceWith(fallback()), { once: true });
   return img;
 }

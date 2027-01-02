@@ -10,7 +10,8 @@ import { parseRoute } from './router.js';
 
 /** Wires the store together. `env` holds the page's slots and everything from the outside world. */
 export function createApp(env) {
-  const { slots, apps, state, win } = env;
+  const { slots, state, win } = env;
+  let apps = env.apps;
   const ctx = { ...env, onClose: () => (win.location.hash ? (win.location.hash = '') : showRoute({ view: 'grid' })) };
   let view = { query: '', category: 'All', sort: 'relevance', pwaOnly: false, favOnly: false };
   let theme = applyTheme(env.theme, win.document).id;
@@ -67,5 +68,16 @@ export function createApp(env) {
       update({ query: '' });
     },
   };
-  return { actions, showRoute, view: () => ({ ...view }), theme: () => theme, update };
+  const setApps = (next) => {
+    if (!next.length || JSON.stringify(next) === JSON.stringify(apps)) return;
+    apps = next;
+    renderList();
+    showRoute(parseRoute(win.location.hash));
+  };
+  const setHealth = (next) => {
+    if (!Object.keys(next).length) return;
+    ctx.health = next;
+    renderList();
+  };
+  return { actions, showRoute, view: () => ({ ...view }), theme: () => theme, update, setApps, setHealth };
 }

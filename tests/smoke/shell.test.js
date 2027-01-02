@@ -11,6 +11,8 @@ describe('smoke: the store shell', () => {
     const html = read('index.html');
     for (const id of ['toolbar', 'chips', 'recent', 'count', 'grid', 'detail', 'theme-slot', 'install-store']) expect(html).toContain(`id="${id}"`);
     expect(html).toContain('<script type="module" src="src/boot.js"></script>');
+    expect(html).toContain('<link rel="preload" href="data/apps.json" as="fetch"');
+    expect(html).toContain('<link rel="modulepreload" href="src/main.js"');
   });
   it('precaches only files that exist', () => {
     for (const file of SHELL.filter((f) => f !== './')) expect(existsSync(join(root, file)), file).toBe(true);

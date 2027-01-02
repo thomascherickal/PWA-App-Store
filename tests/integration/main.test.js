@@ -47,6 +47,20 @@ describe('start', () => {
     expect(app.theme()).toBe('techno');
     vi.useRealTimers();
   });
+  it('renders cached apps immediately and refreshes from the network in the background', async () => {
+    loadPage();
+    window.localStorage.clear();
+    window.localStorage.setItem('pwa-store:catalog', JSON.stringify([apps()[0]]));
+    window.matchMedia = () => ({ matches: true });
+    let release;
+    const pending = new Promise((r) => (release = r));
+    const fetcher = (url) => pending.then(() => fakeFetch(table)(url));
+    const booting = start(window, fetcher);
+    expect(document.querySelectorAll('.app-card')).toHaveLength(1);
+    release();
+    await booting;
+    expect(document.querySelectorAll('.app-card')).toHaveLength(3);
+  });
   it('uses the real window and fetch by default', async () => {
     loadPage();
     globalThis.fetch = fakeFetch(table);

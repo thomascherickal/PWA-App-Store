@@ -32,7 +32,7 @@ Every progressive web app by Thomas Cherickal in one place, at **https://thomasc
 
 Every icon is a glass scene drawn for its app, so no two look alike.
 
-The ten **RECRUITED companions** (STAR Vault to Counter Coach) go with Thomas Cherickal's book *RECRUITED: The Inbound Recruiter Blueprint*. Each is free, MIT licensed and fully offline, keeps its data in the browser with JSON export and import, ships with sample data you can remove and restore, opens on an Explanation tab with a read-only preview of a fifth of that data, offers six colour themes with their own layouts, has a Sample Data tab that lists every sample entry by category with Add all sample data, and keeps an optional AI assistant open beside the page (below it on phones) that uses only your own OpenRouter API key.
+The ten **RECRUITED companions** (STAR Vault to Counter Coach) go with Thomas Cherickal's book *RECRUITED: The Inbound Recruiter Blueprint*. Each is free, dual-licensed (SSPL v1 / Commercial) and fully offline, keeps its data in the browser with JSON export and import, ships with sample data you can remove and restore, opens on an Explanation tab with a read-only preview of a fifth of that data, offers six colour themes with their own layouts, has a Sample Data tab that lists every sample entry by category with Add all sample data, and keeps an optional AI assistant open beside the page (below it on phones) that uses only your own OpenRouter API key.
 
 ```mermaid
 flowchart LR
@@ -107,6 +107,7 @@ flowchart LR
 
 ```bash
 npm install          # dev tools only; the store itself has no runtime dependencies
+npm run launch       # start the server and open http://localhost:4173/ automatically (or ./launch.sh)
 npm run serve        # http://localhost:4173/
 npm test             # unit, integration, smoke, security and performance suites
 npm run test:e2e     # Playwright on desktop, phone and tablet (portrait and landscape)
@@ -180,7 +181,7 @@ The store uses no AI. If an AI feature is ever added, it must connect only with 
 
 ## License
 
-MIT © Thomas Cherickal.
+Dual-licensed under [SSPL v1](LICENSE) and a [Commercial License](COMMERCIAL-LICENSE.md). © Thomas Cherickal.
 
 ## App descriptions and looks
 
@@ -192,13 +193,13 @@ Apps sit two to a row on perfectly square cards on desktops and landscape tablet
 
 **Dark is the default.** Anyone who has never picked a look gets Dark, whatever their system's light or dark setting. A look you pick is saved on your device and used from then on.
 
-Every launch opens with a splash (`src/splash.js`, `src/ui/splash.js`, `styles/splash.css`): the store's icon, its name and the number of apps on a glass pane over the page. The splash shows each of the six looks in picker order for 380 ms, blending the page's gradients smoothly from one to the next, then settles on your own look (Dark if you never chose one), holds for 320 ms and fades out in 420 ms, about 3 seconds in all. A click, tap or any key skips straight to the fade. The looks it shows are never saved. With reduced motion turned on, no splash is shown. The splash is hidden from screen readers, since the header says the same, and it is removed from the page when it ends.
+Every launch opens with a splash (`src/splash.js`, `src/ui/splash.js`, `styles/splash.css`): the store's icon, its name and the tagline on a glass pane over the page. The splash shows each of the six looks in picker order for 200 ms, blending the page's gradients smoothly from one to the next, then settles on your own look (Dark if you never chose one), holds for 160 ms and fades out in 240 ms, about 1.6 seconds in all. A click, tap or any key skips straight to the fade. The looks it shows are never saved. With reduced motion turned on, no splash is shown. The splash is hidden from screen readers, since the header says the same, and it is removed from the page when it ends.
 
 ```mermaid
 flowchart LR
   A[Launch] --> B{Reduced motion?}
   B -- yes --> F[Your look]
-  B -- no --> C[Six looks, 380 ms each]
+  B -- no --> C[Six looks, 200 ms each]
   C --> D[Your look, Dark by default]
   C -- click or key --> D
   D --> E[Fade out, splash removed]

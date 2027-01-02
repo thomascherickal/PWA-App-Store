@@ -81,4 +81,14 @@ describe('store app', () => {
     app.update({});
     expect(doc.getElementById('recent').textContent).toContain('Jump back in');
   });
+  it('refreshes apps and health incrementally, skipping no-op updates', () => {
+    const { doc, app } = build();
+    app.setApps([]);
+    app.setApps(apps());
+    app.setHealth({});
+    app.setApps([apps()[0]]);
+    expect(cards(doc)).toEqual(['demo-app']);
+    app.setHealth({ 'demo-app': { ok: false, checked: 'x' } });
+    expect(doc.body.textContent).toContain('Unreachable');
+  });
 });

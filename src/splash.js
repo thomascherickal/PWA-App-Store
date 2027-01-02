@@ -1,8 +1,8 @@
 import { THEMES, applyTheme } from './themes.js';
 import { splashView } from './ui/splash.js';
 
-/** Milliseconds: each look on show, the settled look's hold, and the fade out. About 3 s in all. */
-export const TIMING = Object.freeze({ step: 380, hold: 320, fade: 420 });
+/** Milliseconds: each look on show, the settled look's hold, and the fade out. About 1.6 s in all. */
+export const TIMING = Object.freeze({ step: 200, hold: 160, fade: 240 });
 const REDUCED_MOTION = '(prefers-reduced-motion: reduce)';
 
 /** What a splash that never shows hands back. */

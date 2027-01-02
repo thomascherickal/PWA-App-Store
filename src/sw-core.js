@@ -1,19 +1,8 @@
-/** Offline support for the store: the shell is cached, the catalog is fetched fresh when online. */
+/** Offline support for the store: same-origin assets and catalog use stale-while-revalidate for instant loads. */
 import { SHELL } from './sw-shell.js';
 
-export const VERSION = 'pwa-store-v10';
+export const VERSION = 'pwa-store-v11';
 export { SHELL };
-/** Fresh from the network, falling back to the cache when offline. */
-export async function networkFirst(request, caches, fetcher) {
-  const cache = await caches.open(VERSION);
-  try {
-    const response = await fetcher(request);
-    if (response.ok) await cache.put(request, response.clone());
-    return response;
-  } catch {
-    return (await cache.match(request)) ?? Response.error();
-  }
-}
 
 /** From the cache when present, refreshing it in the background. */
 export async function staleWhileRevalidate(request, caches, fetcher) {
@@ -28,11 +17,11 @@ export async function staleWhileRevalidate(request, caches, fetcher) {
   return cached ?? refresh;
 }
 
-/** Picks a strategy: only same-origin GETs are handled; data files go network-first. */
+/** Picks a strategy: every same-origin GET uses stale-while-revalidate. */
 export function route(request, scopeOrigin) {
   const url = new URL(request.url);
   if (request.method !== 'GET' || url.origin !== scopeOrigin) return null;
-  return url.pathname.includes('/data/') ? 'network' : 'cache';
+  return 'cache';
 }
 
 /** Hooks the strategies into a service worker global. */
@@ -56,8 +45,7 @@ export function installWorker(sw) {
     ),
   );
   sw.addEventListener('fetch', (event) => {
-    const kind = route(event.request, sw.location.origin);
-    if (!kind) return;
-    event.respondWith(kind === 'network' ? networkFirst(event.request, caches, fetcher) : staleWhileRevalidate(event.request, caches, fetcher));
+    if (!route(event.request, sw.location.origin)) return;
+    event.respondWith(staleWhileRevalidate(event.request, caches, fetcher));
   });
 }
